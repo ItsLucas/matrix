@@ -1,0 +1,1178 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Matrix Control Plane</title>
+  <style>
+    :root {
+      --bg: #f4efe4;
+      --surface: #fffdf7;
+      --ink: #1f2a2c;
+      --muted: #5b6768;
+      --accent: #bf4f24;
+      --accent-2: #006a72;
+      --ok: #1e7c41;
+      --warn: #915d00;
+      --error: #9b1d20;
+      --line: #d9d1bf;
+      --shadow: 0 10px 30px rgba(31, 42, 44, 0.12);
+      --radius: 14px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      color: var(--ink);
+      background:
+        radial-gradient(80rem 40rem at 10% -20%, #f8d9bc 0%, transparent 55%),
+        radial-gradient(70rem 35rem at 90% -10%, #cde9ec 0%, transparent 58%),
+        var(--bg);
+      font-family: "Fira Sans", "Trebuchet MS", sans-serif;
+      min-height: 100vh;
+      line-height: 1.4;
+    }
+
+    .wrap {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 20px;
+      display: grid;
+      gap: 16px;
+      grid-template-columns: repeat(12, minmax(0, 1fr));
+      animation: rise 400ms ease-out;
+    }
+
+    .card {
+      background: color-mix(in srgb, var(--surface) 94%, white 6%);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 14px;
+    }
+
+    .hero {
+      grid-column: 1 / -1;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      background:
+        linear-gradient(125deg, rgba(191, 79, 36, 0.1), rgba(0, 106, 114, 0.12)),
+        var(--surface);
+    }
+
+    .hero h1 {
+      margin: 0;
+      font-family: "Avenir Next Condensed", "Franklin Gothic Medium", sans-serif;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      font-size: 1.3rem;
+    }
+
+    .hero p {
+      margin: 4px 0 0;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    .auth {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .col-4 { grid-column: span 4; }
+    .col-6 { grid-column: span 6; }
+    .col-8 { grid-column: span 8; }
+    .col-12 { grid-column: span 12; }
+
+    h2 {
+      margin: 0 0 10px;
+      font-size: 1rem;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+    }
+
+    .row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+      margin-bottom: 8px;
+    }
+
+    .row.tight {
+      gap: 6px;
+      margin-bottom: 6px;
+    }
+
+    .row > label {
+      color: var(--muted);
+      font-weight: 600;
+      font-size: 0.88rem;
+    }
+
+    input, select, textarea, button {
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 8px 10px;
+      font: inherit;
+      color: var(--ink);
+      background: #fff;
+    }
+
+    input:focus-visible,
+    select:focus-visible,
+    textarea:focus-visible,
+    button:focus-visible {
+      outline: 2px solid color-mix(in srgb, var(--accent-2) 45%, white 55%);
+      outline-offset: 1px;
+    }
+
+    input, select {
+      min-height: 36px;
+    }
+
+    textarea {
+      width: 100%;
+      min-height: 180px;
+      resize: vertical;
+      font-family: "Iosevka Term", "Courier New", monospace;
+      font-size: 0.85rem;
+    }
+
+    button {
+      cursor: pointer;
+      font-weight: 600;
+      transition: transform 120ms ease, filter 120ms ease;
+    }
+
+    button:disabled {
+      cursor: not-allowed;
+      opacity: 0.55;
+      transform: none;
+      filter: none;
+    }
+
+    button:hover {
+      transform: translateY(-1px);
+      filter: brightness(0.98);
+    }
+
+    .btn-accent {
+      background: var(--accent);
+      border-color: color-mix(in srgb, var(--accent) 70%, black 30%);
+      color: #fff;
+    }
+
+    .btn-alt {
+      background: var(--accent-2);
+      border-color: color-mix(in srgb, var(--accent-2) 68%, black 32%);
+      color: #fff;
+    }
+
+    .status {
+      margin: 8px 0 0;
+      min-height: 1.2em;
+      font-size: 0.9rem;
+    }
+
+    .status.ok { color: var(--ok); }
+    .status.warn { color: var(--warn); }
+    .status.error { color: var(--error); }
+
+    .mono {
+      font-family: "Iosevka Term", "Courier New", monospace;
+      white-space: pre-wrap;
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 10px;
+      min-height: 140px;
+      max-height: 420px;
+      overflow: auto;
+      font-size: 0.82rem;
+    }
+
+    .logs-view {
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 8px;
+      min-height: 140px;
+      max-height: 420px;
+      overflow: auto;
+      font-family: "Iosevka Term", "Courier New", monospace;
+      font-size: 0.82rem;
+      line-height: 1.35;
+    }
+
+    .log-line {
+      white-space: pre-wrap;
+      word-break: break-word;
+      padding: 1px 0;
+    }
+
+    .log-line.warn { color: var(--warn); }
+    .log-line.error { color: var(--error); }
+    .log-line.notice { color: var(--accent-2); }
+    .log-line.debug { color: var(--muted); }
+
+    .annotation-loc {
+      display: inline-block;
+      margin-right: 8px;
+      color: var(--accent-2);
+      text-decoration: underline;
+      cursor: pointer;
+      font-weight: 600;
+    }
+
+    .annotation-title {
+      display: inline-block;
+      margin-right: 6px;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .log-group {
+      border-left: 2px solid var(--line);
+      margin: 2px 0 2px 8px;
+      padding-left: 8px;
+    }
+
+    .log-group > summary {
+      cursor: pointer;
+      color: var(--ink);
+      font-weight: 600;
+      user-select: none;
+      margin-left: -2px;
+    }
+
+    .log-group-body {
+      margin-top: 2px;
+    }
+
+    .agent-list {
+      display: grid;
+      gap: 8px;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    }
+
+    .agent {
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 8px;
+      background: #fff;
+    }
+
+    .agent .id {
+      font-weight: 700;
+    }
+
+    .agent .meta {
+      color: var(--muted);
+      font-size: 0.82rem;
+      margin-top: 3px;
+      word-break: break-all;
+    }
+
+    .template-list {
+      margin: 0;
+      padding-left: 18px;
+      max-height: 210px;
+      overflow: auto;
+    }
+
+    .template-list li {
+      margin: 2px 0;
+      font-family: "Iosevka Term", "Courier New", monospace;
+      font-size: 0.84rem;
+      cursor: pointer;
+      border-radius: 6px;
+      padding: 2px 4px;
+    }
+
+    .template-list li:hover {
+      background: color-mix(in srgb, var(--surface) 80%, var(--accent-2) 20%);
+    }
+
+    .logs-toolbar {
+      display: grid;
+      gap: 8px;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      margin-bottom: 8px;
+    }
+
+    .logs-toolbar .row {
+      margin: 0;
+    }
+
+    .logs-toolbar input,
+    .logs-toolbar select {
+      min-width: 0;
+      width: 100%;
+    }
+
+    .logs-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .logs-run-row {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: 8px;
+      width: 100%;
+    }
+
+    .live-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.8rem;
+      color: var(--muted);
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 4px 10px;
+      background: #fff;
+    }
+
+    .live-pill::before {
+      content: "";
+      width: 8px;
+      height: 8px;
+      border-radius: 999px;
+      background: var(--line);
+    }
+
+    .live-pill.active {
+      color: var(--ok);
+      border-color: color-mix(in srgb, var(--ok) 45%, var(--line) 55%);
+    }
+
+    .live-pill.active::before {
+      background: var(--ok);
+    }
+
+    @keyframes rise {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @media (max-width: 960px) {
+      .col-4, .col-6, .col-8, .col-12 { grid-column: 1 / -1; }
+      .hero { flex-direction: column; align-items: flex-start; }
+      .logs-toolbar { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="card hero">
+      <div>
+        <h1>Matrix Control Plane</h1>
+        <p>Agent status, workflow assignment, notify dispatch, and log streaming.</p>
+      </div>
+      <div class="auth">
+        <label for="apiKey">API Key</label>
+        <input id="apiKey" type="password" placeholder="x-api-key">
+        <button id="saveApiKey">Save</button>
+        <button id="clearApiKey">Clear</button>
+      </div>
+    </section>
+
+    <section class="card col-8">
+      <h2>Agents</h2>
+      <div class="row">
+        <button id="refreshAgents" class="btn-alt">Refresh Agents</button>
+        <button id="notifyAll" class="btn-accent">Notify All</button>
+      </div>
+      <div id="agents" class="agent-list"></div>
+      <p id="agentsStatus" class="status"></p>
+    </section>
+
+    <section class="card col-4">
+      <h2>Templates</h2>
+      <div class="row">
+        <button id="refreshTemplates">Refresh Templates</button>
+      </div>
+      <ul id="templates" class="template-list"></ul>
+      <p id="templatesStatus" class="status"></p>
+    </section>
+
+    <section class="card col-6">
+      <h2>Status</h2>
+      <div class="row">
+        <label for="statusAgent">Agent</label>
+        <select id="statusAgent"></select>
+        <button id="loadStatus">Load Status</button>
+      </div>
+      <pre id="statusOutput" class="mono"></pre>
+      <p id="statusMsg" class="status"></p>
+    </section>
+
+    <section class="card col-6">
+      <h2>Logs</h2>
+      <div class="logs-toolbar">
+        <div class="row tight">
+          <label for="logsAgent">Agent</label>
+          <select id="logsAgent"></select>
+        </div>
+        <div class="row tight">
+          <label for="logsRunId">Run ID</label>
+          <input id="logsRunId" type="text" placeholder="optional run_id">
+        </div>
+        <div class="row tight">
+          <label for="logsRunSelect">Recent Runs</label>
+          <div class="logs-run-row">
+            <select id="logsRunSelect">
+              <option value="">(all runs)</option>
+            </select>
+            <button id="refreshLogsRuns" type="button">Refresh Runs</button>
+          </div>
+        </div>
+        <div class="row tight">
+          <label for="logsSinceSeq">Since Seq</label>
+          <input id="logsSinceSeq" type="number" min="0" step="1" placeholder="optional seq">
+        </div>
+        <div class="logs-actions">
+          <button id="loadLogs">Load Snapshot</button>
+          <button id="startLogsLive" class="btn-alt">Start Live</button>
+          <button id="stopLogsLive" disabled>Stop Live</button>
+          <button id="clearLogs">Clear</button>
+          <span id="logsLivePill" class="live-pill" aria-live="polite">offline</span>
+        </div>
+      </div>
+      <div id="logsOutput" class="logs-view"></div>
+      <p id="logsMsg" class="status"></p>
+    </section>
+
+    <section class="card col-6">
+      <h2>Assign Template</h2>
+      <div class="row">
+        <label for="assignAgent">Agent</label>
+        <select id="assignAgent"></select>
+      </div>
+      <div class="row">
+        <label for="templateName">Template</label>
+        <input id="templateName" type="text" placeholder="template-name">
+      </div>
+      <div class="row">
+        <label><input id="assignNotify" type="checkbox"> notify after assign</label>
+      </div>
+      <div class="row">
+        <button id="assignTemplate" class="btn-accent">Assign Template</button>
+      </div>
+      <p id="assignMsg" class="status"></p>
+    </section>
+
+    <section class="card col-6">
+      <h2>Assign Inline Workflow</h2>
+      <div class="row">
+        <label for="inlineAgent">Agent</label>
+        <select id="inlineAgent"></select>
+      </div>
+      <textarea id="inlineToml" spellcheck="false" placeholder="name = &quot;manual-workflow&quot;&#10;version = 1&#10;&#10;[[steps]]&#10;name = &quot;echo&quot;&#10;run = &quot;echo hello&quot;"></textarea>
+      <div class="row">
+        <label><input id="inlineNotify" type="checkbox"> notify after assign</label>
+        <button id="assignInline">Assign Inline</button>
+      </div>
+      <p id="inlineMsg" class="status"></p>
+    </section>
+  </main>
+
+  <script>
+    const KEY_STORAGE = "matrix.control_plane.api_key";
+    const $ = (id) => document.getElementById(id);
+
+    const state = {
+      agents: [],
+      templates: [],
+      logs: {
+        abortController: null,
+        buffer: "",
+        groupStack: [],
+        live: false,
+        runs: []
+      }
+    };
+
+    function setStatus(id, level, message) {
+      const el = $(id);
+      el.className = "status " + (level || "");
+      el.textContent = message || "";
+    }
+
+    function apiHeaders(includeJson) {
+      const headers = {};
+      const key = $("apiKey").value.trim();
+      if (key) {
+        headers["x-api-key"] = key;
+      }
+      if (includeJson) {
+        headers["content-type"] = "application/json";
+      }
+      return headers;
+    }
+
+    async function apiFetch(path, options = {}) {
+      const response = await fetch(path, {
+        ...options,
+        headers: {
+          ...apiHeaders(Boolean(options.body)),
+          ...(options.headers || {})
+        }
+      });
+      return response;
+    }
+
+    function updateAgentSelects() {
+      const ids = state.agents.map((a) => a.id);
+      ["statusAgent", "logsAgent", "assignAgent", "inlineAgent"].forEach((selectId) => {
+        const el = $(selectId);
+        const previous = el.value;
+        el.innerHTML = "";
+        ids.forEach((id) => {
+          const opt = document.createElement("option");
+          opt.value = id;
+          opt.textContent = id;
+          el.appendChild(opt);
+        });
+        if (ids.includes(previous)) {
+          el.value = previous;
+        }
+      });
+
+      refreshLogsRuns().catch(() => {});
+    }
+
+    function renderLogsRuns() {
+      const select = $("logsRunSelect");
+      const previous = select.value;
+      select.innerHTML = "";
+
+      const defaultOption = document.createElement("option");
+      defaultOption.value = "";
+      defaultOption.textContent = "(all runs)";
+      select.appendChild(defaultOption);
+
+      for (const run of state.logs.runs) {
+        const option = document.createElement("option");
+        option.value = run.run_id || "";
+        const status = run.success ? "ok" : "fail";
+        const workflow = run.workflow || "workflow";
+        const duration = Number.isFinite(run.duration_ms) ? (run.duration_ms + "ms") : "-";
+        const finishedAt = formatShortTime(run.finished_at);
+        option.textContent =
+          workflow + " · " + status + " · " + duration + " · " + finishedAt + " · " + (run.run_id || "-");
+        select.appendChild(option);
+      }
+
+      if (previous && state.logs.runs.some((run) => run.run_id === previous)) {
+        select.value = previous;
+      }
+    }
+
+    function formatShortTime(value) {
+      if (!value) {
+        return "-";
+      }
+      const date = new Date(value);
+      if (Number.isNaN(date.getTime())) {
+        return String(value);
+      }
+      const year = String(date.getFullYear());
+      const month = String(date.getMonth() + 1).padStart(2, "0");
+      const day = String(date.getDate()).padStart(2, "0");
+      const hour = String(date.getHours()).padStart(2, "0");
+      const minute = String(date.getMinutes()).padStart(2, "0");
+      const second = String(date.getSeconds()).padStart(2, "0");
+      return year + "-" + month + "-" + day + " " + hour + ":" + minute + ":" + second;
+    }
+
+    async function refreshLogsRuns() {
+      const agentId = $("logsAgent").value;
+      state.logs.runs = [];
+      renderLogsRuns();
+      if (!agentId) {
+        return;
+      }
+
+      try {
+        const response = await apiFetch("/api/agents/" + encodeURIComponent(agentId) + "/runs");
+        const text = await response.text();
+        if (!response.ok) {
+          throw new Error(text || ("HTTP " + response.status));
+        }
+        const payload = JSON.parse(text);
+        const runs = Array.isArray(payload) ? payload : [];
+        state.logs.runs = runs.slice().reverse();
+        renderLogsRuns();
+      } catch (error) {
+        setStatus("logsMsg", "warn", "Runs load failed: " + error.message);
+      }
+    }
+
+    function onLogsRunSelected() {
+      const runId = $("logsRunSelect").value;
+      $("logsRunId").value = runId;
+      if (runId) {
+        $("logsSinceSeq").value = "";
+        loadLogs();
+      }
+    }
+
+    async function refreshAgents() {
+      setStatus("agentsStatus", "warn", "Loading agents...");
+      try {
+        const response = await apiFetch("/api/agents");
+        const text = await response.text();
+        if (!response.ok) {
+          throw new Error(text || ("HTTP " + response.status));
+        }
+        state.agents = JSON.parse(text);
+        const host = $("agents");
+        host.innerHTML = "";
+        for (const agent of state.agents) {
+          const el = document.createElement("div");
+          el.className = "agent";
+          el.innerHTML = `
+            <div class="id">${escapeHtml(agent.id)}</div>
+            <div class="meta">${escapeHtml(agent.addr)}</div>
+            <div class="meta">source: ${escapeHtml(agent.source)}</div>
+            <div class="meta">version: ${escapeHtml(agent.version || "-")}</div>
+          `;
+          host.appendChild(el);
+        }
+        updateAgentSelects();
+        setStatus("agentsStatus", "ok", "Loaded " + state.agents.length + " agents.");
+      } catch (error) {
+        setStatus("agentsStatus", "error", "Failed: " + error.message);
+      }
+    }
+
+    async function refreshTemplates() {
+      setStatus("templatesStatus", "warn", "Loading templates...");
+      try {
+        const response = await apiFetch("/api/workflows");
+        const text = await response.text();
+        if (!response.ok) {
+          throw new Error(text || ("HTTP " + response.status));
+        }
+        state.templates = JSON.parse(text);
+        const host = $("templates");
+        host.innerHTML = "";
+        state.templates.forEach((item) => {
+          const li = document.createElement("li");
+          li.textContent = item.name;
+          li.title = item.key;
+          li.addEventListener("click", () => {
+            $("templateName").value = item.name;
+          });
+          host.appendChild(li);
+        });
+        setStatus("templatesStatus", "ok", "Loaded " + state.templates.length + " templates.");
+      } catch (error) {
+        setStatus("templatesStatus", "error", "Failed: " + error.message);
+      }
+    }
+
+    async function notifyAll() {
+      setStatus("agentsStatus", "warn", "Notifying all known agents...");
+      try {
+        const response = await apiFetch("/api/agents/notify", {
+          method: "POST",
+          body: JSON.stringify({ agent_ids: [] })
+        });
+        const text = await response.text();
+        if (!response.ok) {
+          throw new Error(text || ("HTTP " + response.status));
+        }
+        const payload = JSON.parse(text);
+        setStatus(
+          "agentsStatus",
+          payload.failed === 0 ? "ok" : "warn",
+          "Notified " + payload.notified + ", failed " + payload.failed + "."
+        );
+      } catch (error) {
+        setStatus("agentsStatus", "error", "Notify failed: " + error.message);
+      }
+    }
+
+    async function loadStatus() {
+      const agentId = $("statusAgent").value;
+      if (!agentId) {
+        setStatus("statusMsg", "warn", "Select an agent first.");
+        return;
+      }
+      setStatus("statusMsg", "warn", "Loading status...");
+      try {
+        const response = await apiFetch("/api/agents/" + encodeURIComponent(agentId) + "/status");
+        const text = await response.text();
+        if (!response.ok) {
+          throw new Error(text || ("HTTP " + response.status));
+        }
+        $("statusOutput").textContent = formatJson(text);
+        setStatus("statusMsg", "ok", "Status loaded.");
+      } catch (error) {
+        setStatus("statusMsg", "error", "Status failed: " + error.message);
+      }
+    }
+
+    async function loadLogs() {
+      stopLogsLive();
+      const agentId = $("logsAgent").value;
+      if (!agentId) {
+        setStatus("logsMsg", "warn", "Select an agent first.");
+        return;
+      }
+      setStatus("logsMsg", "warn", "Loading logs...");
+      resetLogsView();
+      try {
+        const response = await apiFetch(
+          "/api/agents/" + encodeURIComponent(agentId) + "/logs" + buildLogsQuery(false)
+        );
+        const text = await response.text();
+        if (!response.ok) {
+          throw new Error(text || ("HTTP " + response.status));
+        }
+        appendActionsChunk(text);
+        flushActionsBuffer(true);
+        setStatus("logsMsg", "ok", "Snapshot loaded.");
+      } catch (error) {
+        setStatus("logsMsg", "error", "Logs failed: " + error.message);
+      }
+    }
+
+    async function startLogsLive() {
+      stopLogsLive();
+      const agentId = $("logsAgent").value;
+      if (!agentId) {
+        setStatus("logsMsg", "warn", "Select an agent first.");
+        return;
+      }
+
+      resetLogsView();
+      setStatus("logsMsg", "warn", "Connecting live logs...");
+
+      const controller = new AbortController();
+      state.logs.abortController = controller;
+      setLogsLiveState(true);
+
+      try {
+        const response = await apiFetch(
+          "/api/agents/" + encodeURIComponent(agentId) + "/logs" + buildLogsQuery(true),
+          { signal: controller.signal }
+        );
+        if (!response.ok) {
+          const message = await response.text();
+          throw new Error(message || ("HTTP " + response.status));
+        }
+
+        const reader = response.body && response.body.getReader ? response.body.getReader() : null;
+        if (!reader) {
+          const text = await response.text();
+          appendActionsChunk(text);
+          flushActionsBuffer(true);
+          setLogsLiveState(false);
+          state.logs.abortController = null;
+          setStatus("logsMsg", "warn", "Live stream unsupported by browser, loaded buffered text.");
+          return;
+        }
+
+        const decoder = new TextDecoder();
+        setStatus("logsMsg", "ok", "Live stream connected.");
+
+        while (true) {
+          const { value, done } = await reader.read();
+          if (done) {
+            break;
+          }
+          appendActionsChunk(decoder.decode(value, { stream: true }));
+        }
+
+        appendActionsChunk(decoder.decode());
+        flushActionsBuffer(true);
+        if (state.logs.abortController === controller) {
+          state.logs.abortController = null;
+          setLogsLiveState(false);
+          setStatus("logsMsg", "warn", "Live stream ended.");
+        }
+      } catch (error) {
+        if (controller.signal.aborted) {
+          setLogsLiveState(false);
+          setStatus("logsMsg", "warn", "Live stream stopped.");
+          return;
+        }
+        if (state.logs.abortController === controller) {
+          state.logs.abortController = null;
+        }
+        setLogsLiveState(false);
+        setStatus("logsMsg", "error", "Live logs failed: " + error.message);
+      }
+    }
+
+    function stopLogsLive() {
+      const controller = state.logs.abortController;
+      if (!controller) {
+        return;
+      }
+      state.logs.abortController = null;
+      setLogsLiveState(false);
+      controller.abort();
+    }
+
+    function clearLogs() {
+      stopLogsLive();
+      resetLogsView();
+      setStatus("logsMsg", "ok", "Logs cleared.");
+    }
+
+    function resetLogsView() {
+      state.logs.buffer = "";
+      state.logs.groupStack = [$("logsOutput")];
+      $("logsOutput").innerHTML = "";
+    }
+
+    function setLogsLiveState(live) {
+      state.logs.live = Boolean(live);
+      $("stopLogsLive").disabled = !state.logs.live;
+      $("startLogsLive").disabled = state.logs.live;
+      $("loadLogs").disabled = state.logs.live;
+      const pill = $("logsLivePill");
+      pill.className = state.logs.live ? "live-pill active" : "live-pill";
+      pill.textContent = state.logs.live ? "live" : "offline";
+    }
+
+    function buildLogsQuery(follow) {
+      const params = new URLSearchParams();
+      params.set("format", "actions");
+      params.set("follow", follow ? "true" : "false");
+      const runId = $("logsRunId").value.trim();
+      const sinceSeqRaw = $("logsSinceSeq").value.trim();
+
+      if (runId) {
+        params.set("run_id", runId);
+      }
+      if (sinceSeqRaw) {
+        const parsed = Number(sinceSeqRaw);
+        if (Number.isFinite(parsed) && parsed >= 0) {
+          params.set("since_seq", String(Math.floor(parsed)));
+        }
+      }
+
+      return "?" + params.toString();
+    }
+
+    function appendActionsChunk(chunk) {
+      if (!chunk) {
+        return;
+      }
+      state.logs.buffer += chunk;
+
+      flushActionsBuffer(false);
+    }
+
+    function flushActionsBuffer(flushTail) {
+      while (true) {
+        const newline = state.logs.buffer.indexOf("\n");
+        if (newline < 0) {
+          break;
+        }
+        const line = state.logs.buffer.slice(0, newline).replace(/\r$/, "");
+        state.logs.buffer = state.logs.buffer.slice(newline + 1);
+        appendActionsLine(line);
+      }
+
+      if (flushTail && state.logs.buffer.trim().length > 0) {
+        const tail = state.logs.buffer.replace(/\r$/, "");
+        state.logs.buffer = "";
+        appendActionsLine(tail);
+      }
+    }
+
+    function appendActionsLine(line) {
+      if (!state.logs.groupStack.length) {
+        state.logs.groupStack = [$("logsOutput")];
+      }
+
+      const command = parseActionsCommand(line);
+      if (command && command.name === "group") {
+        openLogGroup(command.value || "group");
+        return;
+      }
+      if (command && command.name === "endgroup") {
+        closeLogGroup();
+        return;
+      }
+
+      const host = state.logs.groupStack[state.logs.groupStack.length - 1];
+      const row = document.createElement("div");
+      row.className = "log-line";
+
+      if (command) {
+        if (command.name === "error") {
+          row.classList.add("error");
+        } else if (command.name === "warning") {
+          row.classList.add("warn");
+        } else if (command.name === "notice") {
+          row.classList.add("notice");
+        } else if (command.name === "debug") {
+          row.classList.add("debug");
+        }
+        if (isAnnotationCommand(command.name)) {
+          renderAnnotationLine(row, command);
+        } else {
+          row.textContent = command.value || "";
+        }
+      } else {
+        row.textContent = line;
+      }
+
+      host.appendChild(row);
+      $("logsOutput").scrollTop = $("logsOutput").scrollHeight;
+    }
+
+    function openLogGroup(title) {
+      const parent = state.logs.groupStack[state.logs.groupStack.length - 1];
+      const details = document.createElement("details");
+      details.className = "log-group";
+      details.open = true;
+
+      const summary = document.createElement("summary");
+      summary.textContent = title;
+      details.appendChild(summary);
+
+      const body = document.createElement("div");
+      body.className = "log-group-body";
+      details.appendChild(body);
+
+      parent.appendChild(details);
+      state.logs.groupStack.push(body);
+      $("logsOutput").scrollTop = $("logsOutput").scrollHeight;
+    }
+
+    function closeLogGroup() {
+      if (state.logs.groupStack.length > 1) {
+        state.logs.groupStack.pop();
+      }
+    }
+
+    function parseActionsCommand(line) {
+      if (!line.startsWith("::")) {
+        return null;
+      }
+      const split = line.indexOf("::", 2);
+      if (split < 0) {
+        return null;
+      }
+
+      const head = line.slice(2, split).trim();
+      const value = line.slice(split + 2);
+      if (!head) {
+        return null;
+      }
+
+      const name = head.split(/[\s,]/, 1)[0].toLowerCase();
+      const params = parseActionsParams(head, name);
+      return { name, head, value: decodeActionsValue(value), params };
+    }
+
+    function parseActionsParams(head, name) {
+      const rest = head.slice(name.length).trim().replace(/^,/, "").trim();
+      if (!rest) {
+        return {};
+      }
+
+      const params = {};
+      rest.split(",").forEach((part) => {
+        const idx = part.indexOf("=");
+        if (idx <= 0) {
+          return;
+        }
+        const key = part.slice(0, idx).trim();
+        const rawValue = part.slice(idx + 1).trim();
+        if (!key) {
+          return;
+        }
+        params[key] = decodeActionsValue(rawValue);
+      });
+      return params;
+    }
+
+    function decodeActionsValue(value) {
+      return String(value)
+        .replaceAll("%0D", "\r")
+        .replaceAll("%0A", "\n")
+        .replaceAll("%3A", ":")
+        .replaceAll("%2C", ",")
+        .replaceAll("%25", "%");
+    }
+
+    function isAnnotationCommand(name) {
+      return name === "error" || name === "warning" || name === "notice";
+    }
+
+    function renderAnnotationLine(row, command) {
+      const params = command.params || {};
+      const file = params.file;
+      const line = params.line;
+      const title = params.title;
+
+      if (file) {
+        const loc = document.createElement("a");
+        const suffix = line ? (":" + line) : "";
+        const locationText = file + suffix;
+        loc.href = "#";
+        loc.className = "annotation-loc";
+        loc.textContent = locationText;
+        loc.title = "Click to copy location";
+        loc.addEventListener("click", (event) => {
+          event.preventDefault();
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(locationText).catch(() => {});
+          }
+          setStatus("logsMsg", "ok", "Copied location: " + locationText);
+        });
+        row.appendChild(loc);
+      }
+
+      if (title) {
+        const titleEl = document.createElement("span");
+        titleEl.className = "annotation-title";
+        titleEl.textContent = "[" + title + "]";
+        row.appendChild(titleEl);
+      }
+
+      const message = document.createElement("span");
+      message.textContent = command.value || "";
+      row.appendChild(message);
+    }
+
+    async function assignTemplate() {
+      const agentId = $("assignAgent").value;
+      const workflowName = $("templateName").value.trim();
+      if (!agentId || !workflowName) {
+        setStatus("assignMsg", "warn", "Select agent and template.");
+        return;
+      }
+      setStatus("assignMsg", "warn", "Assigning template...");
+      try {
+        const response = await apiFetch("/api/agents/" + encodeURIComponent(agentId) + "/assign", {
+          method: "POST",
+          body: JSON.stringify({
+            workflow_name: workflowName,
+            notify: $("assignNotify").checked
+          })
+        });
+        const text = await response.text();
+        if (!response.ok) {
+          throw new Error(text || ("HTTP " + response.status));
+        }
+        const payload = JSON.parse(text);
+        setStatus("assignMsg", "ok", "Assigned to " + payload.agent_id + ".");
+      } catch (error) {
+        setStatus("assignMsg", "error", "Assign failed: " + error.message);
+      }
+    }
+
+    async function assignInline() {
+      const agentId = $("inlineAgent").value;
+      const workflowToml = $("inlineToml").value.trim();
+      if (!agentId || !workflowToml) {
+        setStatus("inlineMsg", "warn", "Select agent and provide workflow TOML.");
+        return;
+      }
+      setStatus("inlineMsg", "warn", "Assigning inline workflow...");
+      try {
+        const response = await apiFetch("/api/agents/" + encodeURIComponent(agentId) + "/assign", {
+          method: "POST",
+          body: JSON.stringify({
+            workflow_toml: workflowToml,
+            notify: $("inlineNotify").checked
+          })
+        });
+        const text = await response.text();
+        if (!response.ok) {
+          throw new Error(text || ("HTTP " + response.status));
+        }
+        const payload = JSON.parse(text);
+        setStatus("inlineMsg", "ok", "Assigned to " + payload.agent_id + ".");
+      } catch (error) {
+        setStatus("inlineMsg", "error", "Assign failed: " + error.message);
+      }
+    }
+
+    function escapeHtml(value) {
+      return String(value)
+        .replaceAll("&", "&amp;")
+        .replaceAll("<", "&lt;")
+        .replaceAll(">", "&gt;")
+        .replaceAll("\"", "&quot;")
+        .replaceAll("'", "&#39;");
+    }
+
+    function formatJson(text) {
+      try {
+        return JSON.stringify(JSON.parse(text), null, 2);
+      } catch (_) {
+        return text;
+      }
+    }
+
+    function loadApiKey() {
+      const stored = localStorage.getItem(KEY_STORAGE);
+      if (stored) {
+        $("apiKey").value = stored;
+      }
+    }
+
+    function saveApiKey() {
+      localStorage.setItem(KEY_STORAGE, $("apiKey").value.trim());
+      setStatus("agentsStatus", "ok", "API key saved in localStorage.");
+    }
+
+    function clearApiKey() {
+      localStorage.removeItem(KEY_STORAGE);
+      $("apiKey").value = "";
+      setStatus("agentsStatus", "ok", "API key cleared.");
+    }
+
+    function wireEvents() {
+      $("refreshAgents").addEventListener("click", refreshAgents);
+      $("notifyAll").addEventListener("click", notifyAll);
+      $("refreshTemplates").addEventListener("click", refreshTemplates);
+      $("loadStatus").addEventListener("click", loadStatus);
+      $("loadLogs").addEventListener("click", loadLogs);
+      $("startLogsLive").addEventListener("click", startLogsLive);
+      $("stopLogsLive").addEventListener("click", stopLogsLive);
+      $("clearLogs").addEventListener("click", clearLogs);
+      $("refreshLogsRuns").addEventListener("click", refreshLogsRuns);
+      $("logsRunSelect").addEventListener("change", onLogsRunSelected);
+      $("logsAgent").addEventListener("change", refreshLogsRuns);
+      $("assignTemplate").addEventListener("click", assignTemplate);
+      $("assignInline").addEventListener("click", assignInline);
+      $("saveApiKey").addEventListener("click", saveApiKey);
+      $("clearApiKey").addEventListener("click", clearApiKey);
+    }
+
+    async function bootstrap() {
+      loadApiKey();
+      resetLogsView();
+      setLogsLiveState(false);
+      wireEvents();
+      await refreshAgents();
+      await refreshTemplates();
+    }
+
+    bootstrap();
+  </script>
+</body>
+</html>

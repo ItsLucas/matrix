@@ -1,0 +1,14 @@
+[Unit]
+Description=Matrix Server
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+Environment=MATRIX_SERVER_CONFIG=/etc/matrix/server.toml
+ExecStart=/usr/bin/matrix-server
+Restart=on-failure
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target

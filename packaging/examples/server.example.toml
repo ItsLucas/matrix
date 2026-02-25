@@ -1,0 +1,18 @@
+listen_addr = "0.0.0.0:9000"
+hmac_secret = "CHANGE_ME_HMAC_SECRET"
+
+[config_store]
+endpoint = "https://your-s3-or-r2-endpoint"
+bucket = "matrix"
+access_key = "CHANGE_ME_ACCESS_KEY"
+secret_key = "CHANGE_ME_SECRET_KEY"
+region = "auto"
+
+# Optional static fallback agents
+# [[agents]]
+# id = "agent-001"
+# addr = "http://127.0.0.1:8090"
+
+# Optional control-plane API key
+# [control_plane_auth]
+# api_key = "CHANGE_ME_CONTROL_PLANE_API_KEY"

@@ -1,0 +1,15 @@
+[package]
+name = "matrix-common"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+serde = { workspace = true }
+serde_json = { workspace = true }
+toml = { workspace = true }
+thiserror = { workspace = true }
+tracing = { workspace = true }
+hmac = { workspace = true }
+sha2 = { workspace = true }
+aws-sdk-s3 = { workspace = true }
+async-trait = "0.1"

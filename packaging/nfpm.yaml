@@ -1,0 +1,39 @@
+name: matrix
+arch: ${NFPM_ARCH}
+platform: linux
+version: ${VERSION}
+section: default
+priority: optional
+maintainer: Matrix Team
+description: Matrix agent and server binaries
+homepage: https://github.com/${GITHUB_REPOSITORY}
+license: Proprietary
+contents:
+  - src: ./staging/usr/bin/matrix-agent
+    dst: /usr/bin/matrix-agent
+    file_info:
+      mode: 0755
+  - src: ./staging/usr/bin/matrix-server
+    dst: /usr/bin/matrix-server
+    file_info:
+      mode: 0755
+  - src: ./staging/etc/matrix/agent.toml
+    dst: /etc/matrix/agent.toml
+    file_info:
+      mode: 0644
+  - src: ./staging/etc/matrix/server.toml
+    dst: /etc/matrix/server.toml
+    file_info:
+      mode: 0644
+  - src: ./staging/usr/lib/systemd/system/matrix-agent.service
+    dst: /usr/lib/systemd/system/matrix-agent.service
+    file_info:
+      mode: 0644
+  - src: ./staging/usr/lib/systemd/system/matrix-server.service
+    dst: /usr/lib/systemd/system/matrix-server.service
+    file_info:
+      mode: 0644
+rpm:
+  compression: gzip
+deb:
+  compression: gzip

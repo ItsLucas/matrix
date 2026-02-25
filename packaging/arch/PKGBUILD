@@ -1,0 +1,26 @@
+pkgname=matrix-bin
+pkgver=@VERSION@
+pkgrel=1
+pkgdesc="Matrix agent and server binaries"
+arch=('x86_64')
+url="https://github.com/@REPO@"
+license=('custom')
+depends=('glibc' 'systemd')
+source=(
+  'matrix-agent'
+  'matrix-server'
+  'agent.toml'
+  'server.toml'
+  'matrix-agent.service'
+  'matrix-server.service'
+)
+sha256sums=('SKIP' 'SKIP' 'SKIP' 'SKIP' 'SKIP' 'SKIP')
+
+package() {
+  install -Dm755 matrix-agent "$pkgdir/usr/bin/matrix-agent"
+  install -Dm755 matrix-server "$pkgdir/usr/bin/matrix-server"
+  install -Dm644 agent.toml "$pkgdir/etc/matrix/agent.toml"
+  install -Dm644 server.toml "$pkgdir/etc/matrix/server.toml"
+  install -Dm644 matrix-agent.service "$pkgdir/usr/lib/systemd/system/matrix-agent.service"
+  install -Dm644 matrix-server.service "$pkgdir/usr/lib/systemd/system/matrix-server.service"
+}

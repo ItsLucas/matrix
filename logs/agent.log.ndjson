@@ -1,0 +1,532 @@
+{"ts":1771388067,"level":"info","msg":"pulling pending workflow from object storage"}
+{"ts":1771388975,"level":"info","msg":"pulling pending workflow from object storage"}
+{"ts":1771389134,"level":"info","msg":"pulling pending workflow from object storage"}
+{"ts":1771389165,"level":"info","msg":"pulling pending workflow from object storage"}
+{"ts":1771389299,"level":"info","msg":"pulling pending workflow from object storage"}
+{"ts":1771389299,"level":"info","msg":"pulled config.toml (186 bytes)"}
+{"ts":1771389299,"level":"info","workflow":"smoke-run","step":"run-shell","msg":"executing step"}
+{"ts":1771389299,"level":"info","workflow":"smoke-run","step":"run-shell","msg":"hello matrix"}
+{"ts":1771389299,"level":"info","workflow":"smoke-run","step":"mock-uses","msg":"executing step"}
+{"ts":1771389299,"level":"info","workflow":"smoke-run","step":"mock-uses","msg":"mock says hi to matrix"}
+{"ts":1771389299,"level":"info","workflow":"smoke-run","msg":"workflow completed","success":true,"duration_ms":1}
+{"ts":1771389425,"level":"info","msg":"pulling pending workflow from object storage"}
+{"ts":1771389425,"level":"info","msg":"pulled config.toml (186 bytes)"}
+{"ts":1771389425,"level":"info","workflow":"smoke-run","step":"run-shell","msg":"executing step"}
+{"ts":1771389425,"level":"info","workflow":"smoke-run","step":"run-shell","msg":"hello matrix"}
+{"ts":1771389425,"level":"info","workflow":"smoke-run","step":"mock-uses","msg":"executing step"}
+{"ts":1771389425,"level":"info","workflow":"smoke-run","step":"mock-uses","msg":"mock says hi to matrix"}
+{"ts":1771389425,"level":"info","workflow":"smoke-run","msg":"workflow completed","success":true,"duration_ms":1}
+{"ts":1771389426,"level":"info","msg":"pulling pending workflow from object storage"}
+{"ts":1771392724,"level":"info","msg":"pulling pending workflow from object storage"}
+{"ts":1771392724,"level":"info","msg":"pulled config.toml (186 bytes)"}
+{"ts":1771392724,"level":"info","workflow":"smoke-run","step":"run-shell","msg":"executing step"}
+{"ts":1771392724,"level":"info","workflow":"smoke-run","step":"run-shell","msg":"hello matrix"}
+{"ts":1771392724,"level":"info","workflow":"smoke-run","step":"mock-uses","msg":"executing step"}
+{"ts":1771392724,"level":"info","workflow":"smoke-run","step":"mock-uses","msg":"mock says hi to matrix"}
+{"ts":1771392724,"level":"info","workflow":"smoke-run","msg":"workflow completed","success":true,"duration_ms":3}
+{"ts":1771392726,"level":"info","msg":"pulling pending workflow from object storage"}
+{"ts":1771392727,"level":"info","msg":"pulling pending workflow from object storage"}
+{"ts":1771392751,"level":"info","msg":"pulling pending workflow from object storage"}
+{"ts":1771392834,"level":"info","msg":"pulling pending workflow from object storage"}
+{"ts":1771392907,"level":"info","msg":"pulling pending workflow from object storage"}
+{"ts":1771392907,"level":"info","msg":"pulled config.toml (186 bytes)"}
+{"ts":1771392907,"level":"info","workflow":"agent-self-update","step":"self-update","msg":"executing step"}
+{"ts":1771392907,"level":"error","workflow":"agent-self-update","step":"self-update","msg":"no uses handler registered for agent/update","success":false}
+{"ts":1771392907,"level":"info","workflow":"agent-self-update","msg":"workflow completed","success":false,"duration_ms":0}
+{"ts":1771393050,"level":"info","msg":"pulling pending workflow from object storage"}
+{"ts":1771393050,"level":"info","msg":"pulled config.toml (186 bytes)"}
+{"ts":1771393050,"level":"info","workflow":"agent-self-update","step":"self-update","msg":"executing step"}
+{"ts":1771393050,"level":"info","workflow":"agent-self-update","step":"self-update","msg":"update applied to version 0.2.0 for arch x86_64","event":"updated"}
+{"ts":1771393050,"level":"info","workflow":"agent-self-update","msg":"workflow completed","success":true,"duration_ms":0}
+{"ts":1771393124,"level":"info","msg":"pulling pending workflow from object storage"}
+{"ts":1771393124,"level":"info","msg":"pulled config.toml (186 bytes)"}
+{"ts":1771393124,"level":"info","workflow":"smoke-run","step":"run-shell","msg":"executing step"}
+{"ts":1771393124,"level":"info","workflow":"smoke-run","step":"run-shell","msg":"hello matrix"}
+{"ts":1771393124,"level":"info","workflow":"smoke-run","step":"mock-uses","msg":"executing step"}
+{"ts":1771393124,"level":"info","workflow":"smoke-run","step":"mock-uses","msg":"mock says hi to matrix"}
+{"ts":1771393124,"level":"info","workflow":"smoke-run","msg":"workflow completed","success":true,"duration_ms":4}
+{"ts":1771393125,"level":"info","msg":"pulling pending workflow from object storage"}
+{"ts":1771393125,"level":"warn","msg":"no pending workflow found"}
+{"ts":1771393126,"level":"info","msg":"pulling pending workflow from object storage"}
+{"ts":1771393126,"level":"info","msg":"pulled config.toml (186 bytes)"}
+{"ts":1771393126,"level":"info","workflow":"agent-self-update","step":"self-update","msg":"executing step"}
+{"ts":1771393126,"level":"info","workflow":"agent-self-update","step":"self-update","msg":"update applied to version 0.2.0 for arch x86_64","event":"updated"}
+{"ts":1771393126,"level":"info","workflow":"agent-self-update","msg":"workflow completed","success":true,"duration_ms":1}
+{"ts":1771460965,"level":"info","msg":"pulling pending workflow from object storage"}
+{"ts":1771460965,"level":"info","msg":"pulled config.toml (186 bytes)"}
+{"ts":1771460965,"level":"info","workflow":"smoke-run","step":"run-shell","msg":"executing step"}
+{"ts":1771460965,"level":"info","workflow":"smoke-run","step":"run-shell","msg":"hello matrix"}
+{"ts":1771460965,"level":"info","workflow":"smoke-run","step":"mock-uses","msg":"executing step"}
+{"ts":1771460965,"level":"info","workflow":"smoke-run","step":"mock-uses","msg":"mock says hi to matrix"}
+{"ts":1771460965,"level":"info","workflow":"smoke-run","msg":"workflow completed","success":true,"duration_ms":3}
+{"ts":1771460968,"level":"info","msg":"pulling pending workflow from object storage"}
+{"ts":1771460968,"level":"warn","msg":"no pending workflow found"}
+{"ts":1771461046,"level":"info","msg":"pulling pending workflow from object storage"}
+{"ts":1771461046,"level":"info","msg":"pulled config.toml (186 bytes)"}
+{"ts":1771461046,"level":"info","workflow":"agent-self-update","step":"self-update","msg":"executing step"}
+{"ts":1771461046,"level":"info","workflow":"agent-self-update","step":"self-update","msg":"update applied to version 0.2.0 for arch x86_64","event":"updated"}
+{"ts":1771461046,"level":"info","workflow":"agent-self-update","msg":"workflow completed","success":true,"duration_ms":3}
+{"ts":1771461165,"level":"info","msg":"pulling pending workflow from object storage"}
+{"ts":1771461165,"level":"warn","msg":"no pending workflow found"}
+{"ts":1771461167,"level":"info","msg":"pulling pending workflow from object storage"}
+{"ts":1771461167,"level":"info","msg":"pulled config.toml (186 bytes)"}
+{"ts":1771461167,"level":"info","workflow":"smoke-run","step":"run-shell","msg":"executing step"}
+{"ts":1771461167,"level":"info","workflow":"smoke-run","step":"run-shell","msg":"hello matrix"}
+{"ts":1771461167,"level":"info","workflow":"smoke-run","step":"mock-uses","msg":"executing step"}
+{"ts":1771461167,"level":"info","workflow":"smoke-run","step":"mock-uses","msg":"mock says hi to matrix"}
+{"ts":1771461167,"level":"info","workflow":"smoke-run","msg":"workflow completed","success":true,"duration_ms":1}
+{"ts":1771461168,"level":"info","msg":"pulling pending workflow from object storage"}
+{"ts":1771461168,"level":"info","msg":"pulled config.toml (186 bytes)"}
+{"ts":1771461168,"level":"info","workflow":"agent-self-update","step":"self-update","msg":"executing step"}
+{"ts":1771461168,"level":"info","workflow":"agent-self-update","step":"self-update","msg":"update applied to version 0.2.0 for arch x86_64","event":"updated"}
+{"ts":1771461168,"level":"info","workflow":"agent-self-update","msg":"workflow completed","success":true,"duration_ms":1}
+{"ts":1771461781,"level":"info","msg":"pulling pending workflow from object storage"}
+{"ts":1771461781,"level":"info","msg":"pulled config.toml (186 bytes)"}
+{"ts":1771461781,"level":"info","workflow":"smoke-run","step":"run-shell","msg":"executing step"}
+{"ts":1771461781,"level":"info","workflow":"smoke-run","step":"run-shell","msg":"hello matrix"}
+{"ts":1771461781,"level":"info","workflow":"smoke-run","step":"mock-uses","msg":"executing step"}
+{"ts":1771461781,"level":"info","workflow":"smoke-run","step":"mock-uses","msg":"mock says hi to matrix"}
+{"ts":1771461781,"level":"info","workflow":"smoke-run","msg":"workflow completed","success":true,"duration_ms":1}
+{"ts":1771461782,"level":"info","msg":"pulling pending workflow from object storage"}
+{"ts":1771461782,"level":"warn","msg":"no pending workflow found"}
+{"ts":1771461784,"level":"info","msg":"pulling pending workflow from object storage"}
+{"ts":1771461784,"level":"info","msg":"pulled config.toml (186 bytes)"}
+{"ts":1771461784,"level":"info","workflow":"agent-self-update","step":"self-update","msg":"executing step"}
+{"ts":1771461784,"level":"error","workflow":"agent-self-update","step":"self-update","msg":"step execution failed: post-switch health check failed and rolled back: step execution failed: health check launch failed: Exec format error (os error 8)","event":"rolled_back","success":false}
+{"ts":1771461784,"level":"info","workflow":"agent-self-update","msg":"workflow completed","success":false,"duration_ms":1}
+{"ts":1771461869,"level":"info","msg":"pulling pending workflow from object storage"}
+{"ts":1771461869,"level":"info","msg":"pulled config.toml (186 bytes)"}
+{"ts":1771461869,"level":"info","workflow":"agent-self-update","step":"self-update","msg":"executing step"}
+{"ts":1771461869,"level":"info","workflow":"agent-self-update","step":"self-update","msg":"update applied to version 0.2.0 for arch x86_64","event":"updated"}
+{"ts":1771461869,"level":"info","workflow":"agent-self-update","msg":"workflow completed","success":true,"duration_ms":1}
+{"ts":1771461917,"level":"info","msg":"pulling pending workflow from object storage"}
+{"ts":1771461917,"level":"warn","msg":"no pending workflow found"}
+{"ts":1771461918,"level":"info","msg":"pulling pending workflow from object storage"}
+{"ts":1771461918,"level":"info","msg":"pulled config.toml (186 bytes)"}
+{"ts":1771461918,"level":"info","workflow":"smoke-run","step":"run-shell","msg":"executing step"}
+{"ts":1771461918,"level":"info","workflow":"smoke-run","step":"run-shell","msg":"hello matrix"}
+{"ts":1771461918,"level":"info","workflow":"smoke-run","step":"mock-uses","msg":"executing step"}
+{"ts":1771461918,"level":"info","workflow":"smoke-run","step":"mock-uses","msg":"mock says hi to matrix"}
+{"ts":1771461918,"level":"info","workflow":"smoke-run","msg":"workflow completed","success":true,"duration_ms":2}
+{"ts":1771461919,"level":"info","msg":"pulling pending workflow from object storage"}
+{"ts":1771461919,"level":"info","msg":"pulled config.toml (186 bytes)"}
+{"ts":1771461919,"level":"info","workflow":"agent-self-update","step":"self-update","msg":"executing step"}
+{"ts":1771461919,"level":"info","workflow":"agent-self-update","step":"self-update","msg":"update applied to version 0.2.0 for arch x86_64","event":"updated"}
+{"ts":1771461919,"level":"info","workflow":"agent-self-update","msg":"workflow completed","success":true,"duration_ms":4}
+{"ts":1771462462,"level":"info","msg":"pulling pending workflow from object storage"}
+{"ts":1771462462,"level":"info","workflow":"phase5-template","step":"run-check","msg":"executing step"}
+{"ts":1771462462,"level":"info","workflow":"phase5-template","step":"run-check","msg":"phase5 ok"}
+{"ts":1771462462,"level":"info","workflow":"phase5-template","msg":"workflow completed","success":true,"duration_ms":2}
+{"ts":1771462591,"level":"info","msg":"pulling pending workflow from object storage"}
+{"ts":1771462591,"level":"info","workflow":"phase5-template","step":"run-check","msg":"executing step"}
+{"ts":1771462591,"level":"info","workflow":"phase5-template","step":"run-check","msg":"phase5 ok"}
+{"ts":1771462591,"level":"info","workflow":"phase5-template","msg":"workflow completed","success":true,"duration_ms":1}
+{"ts":1771462773,"level":"info","msg":"pulling pending workflow from object storage"}
+{"ts":1771462773,"level":"info","workflow":"phase5-template","step":"run-check","msg":"executing step"}
+{"ts":1771462773,"level":"info","workflow":"phase5-template","step":"run-check","msg":"phase5 ok"}
+{"ts":1771462773,"level":"info","workflow":"phase5-template","msg":"workflow completed","success":true,"duration_ms":1}
+{"ts":1771462854,"level":"info","msg":"pulling pending workflow from object storage"}
+{"ts":1771462854,"level":"info","workflow":"phase5-template","step":"run-check","msg":"executing step"}
+{"ts":1771462854,"level":"info","workflow":"phase5-template","step":"run-check","msg":"phase5 ok"}
+{"ts":1771462854,"level":"info","workflow":"phase5-template","msg":"workflow completed","success":true,"duration_ms":1}
+{"ts":1771462856,"level":"info","msg":"pulling pending workflow from object storage"}
+{"ts":1771462856,"level":"warn","msg":"no pending workflow found"}
+{"ts":1771462858,"level":"info","msg":"pulling pending workflow from object storage"}
+{"ts":1771462858,"level":"info","msg":"pulled config.toml (186 bytes)"}
+{"ts":1771462858,"level":"info","workflow":"agent-self-update","step":"self-update","msg":"executing step"}
+{"ts":1771462858,"level":"info","workflow":"agent-self-update","step":"self-update","msg":"update applied to version 0.2.0 for arch x86_64","event":"updated"}
+{"ts":1771462858,"level":"info","workflow":"agent-self-update","msg":"workflow completed","success":true,"duration_ms":2}
+{"ts":1771462859,"level":"info","msg":"pulling pending workflow from object storage"}
+{"ts":1771462859,"level":"info","msg":"pulled config.toml (186 bytes)"}
+{"ts":1771462859,"level":"info","workflow":"smoke-run","step":"run-shell","msg":"executing step"}
+{"ts":1771462859,"level":"info","workflow":"smoke-run","step":"run-shell","msg":"hello matrix"}
+{"ts":1771462859,"level":"info","workflow":"smoke-run","step":"mock-uses","msg":"executing step"}
+{"ts":1771462859,"level":"info","workflow":"smoke-run","step":"mock-uses","msg":"mock says hi to matrix"}
+{"ts":1771462859,"level":"info","workflow":"smoke-run","msg":"workflow completed","success":true,"duration_ms":3}
+{"ts":1771464300,"level":"info","msg":"pulling pending workflow from object storage"}
+{"ts":1771464301,"level":"info","workflow":"phase5-template","step":"run-check","msg":"executing step"}
+{"ts":1771464301,"level":"info","workflow":"phase5-template","step":"run-check","msg":"phase5 ok"}
+{"ts":1771464301,"level":"info","workflow":"phase5-template","msg":"workflow completed","success":true,"duration_ms":2}
+{"ts":1771464553,"level":"info","msg":"pulling pending workflow from object storage"}
+{"ts":1771464553,"level":"info","msg":"pulled config.toml (186 bytes)"}
+{"ts":1771464553,"level":"info","workflow":"smoke-run","step":"run-shell","msg":"executing step"}
+{"ts":1771464553,"level":"info","workflow":"smoke-run","step":"run-shell","msg":"hello matrix"}
+{"ts":1771464553,"level":"info","workflow":"smoke-run","step":"mock-uses","msg":"executing step"}
+{"ts":1771464553,"level":"info","workflow":"smoke-run","step":"mock-uses","msg":"mock says hi to matrix"}
+{"ts":1771464553,"level":"info","workflow":"smoke-run","msg":"workflow completed","success":true,"duration_ms":3}
+{"ts":1771464555,"level":"info","msg":"pulling pending workflow from object storage"}
+{"ts":1771464555,"level":"info","workflow":"phase5-template","step":"run-check","msg":"executing step"}
+{"ts":1771464555,"level":"info","workflow":"phase5-template","step":"run-check","msg":"phase5 ok"}
+{"ts":1771464555,"level":"info","workflow":"phase5-template","msg":"workflow completed","success":true,"duration_ms":1}
+{"ts":1771464851,"level":"info","msg":"pulling pending workflow from object storage"}
+{"ts":1771464851,"level":"info","msg":"pulled config.toml (186 bytes)"}
+{"ts":1771464851,"level":"info","workflow":"smoke-run","step":"run-shell","msg":"executing step"}
+{"ts":1771464851,"level":"info","workflow":"smoke-run","step":"run-shell","msg":"hello matrix"}
+{"ts":1771464851,"level":"info","workflow":"smoke-run","step":"mock-uses","msg":"executing step"}
+{"ts":1771464851,"level":"info","workflow":"smoke-run","step":"mock-uses","msg":"mock says hi to matrix"}
+{"ts":1771464851,"level":"info","workflow":"smoke-run","msg":"workflow completed","success":true,"duration_ms":1}
+{"ts":1771464852,"level":"info","msg":"pulling pending workflow from object storage"}
+{"ts":1771464853,"level":"info","msg":"pulling pending workflow from object storage"}
+{"ts":1771464853,"level":"info","msg":"pulled config.toml (186 bytes)"}
+{"ts":1771464853,"level":"info","workflow":"agent-self-update","step":"self-update","msg":"executing step"}
+{"ts":1771464853,"level":"info","workflow":"agent-self-update","step":"self-update","msg":"update applied to version 0.2.0 for arch x86_64","event":"updated"}
+{"ts":1771464853,"level":"info","workflow":"agent-self-update","msg":"workflow completed","success":true,"duration_ms":2}
+{"ts":1771464854,"level":"info","msg":"pulling pending workflow from object storage"}
+{"ts":1771464854,"level":"info","workflow":"phase5-template","step":"run-check","msg":"executing step"}
+{"ts":1771464854,"level":"info","workflow":"phase5-template","step":"run-check","msg":"phase5 ok"}
+{"ts":1771464854,"level":"info","workflow":"phase5-template","msg":"workflow completed","success":true,"duration_ms":1}
+{"ts":1771464875,"level":"info","msg":"pulling pending workflow from object storage"}
+{"ts":1771464875,"level":"info","workflow":"phase5-template","step":"run-check","msg":"executing step"}
+{"ts":1771464875,"level":"info","workflow":"phase5-template","step":"run-check","msg":"phase5 ok"}
+{"ts":1771464875,"level":"info","workflow":"phase5-template","msg":"workflow completed","success":true,"duration_ms":1}
+{"ts":1771464939,"level":"info","msg":"pulling pending workflow from object storage"}
+{"ts":1771464939,"level":"info","workflow":"phase5-template","step":"run-check","msg":"executing step"}
+{"ts":1771464939,"level":"info","workflow":"phase5-template","step":"run-check","msg":"phase5 ok"}
+{"ts":1771464939,"level":"info","workflow":"phase5-template","msg":"workflow completed","success":true,"duration_ms":1}
+{"ts":1771465916,"level":"info","msg":"pulling pending workflow from object storage"}
+{"ts":1771465916,"level":"info","workflow":"phase5-template","step":"run-check","msg":"executing step"}
+{"ts":1771465916,"level":"info","workflow":"phase5-template","step":"run-check","msg":"phase5 ok"}
+{"ts":1771465916,"level":"info","workflow":"phase5-template","msg":"workflow completed","success":true,"duration_ms":1}
+{"ts":1771466271,"level":"info","msg":"pulling pending workflow from object storage"}
+{"ts":1771466271,"level":"info","workflow":"phase5-template","step":"run-check","msg":"executing step"}
+{"ts":1771466271,"level":"info","workflow":"phase5-template","step":"run-check","msg":"phase5 ok"}
+{"ts":1771466271,"level":"info","workflow":"phase5-template","msg":"workflow completed","success":true,"duration_ms":2}
+{"ts":1771467114,"level":"info","msg":"pulling pending workflow from object storage"}
+{"ts":1771467114,"level":"info","msg":"pulled config.toml (186 bytes)"}
+{"ts":1771467114,"level":"info","workflow":"agent-self-update","step":"self-update","msg":"executing step"}
+{"ts":1771467114,"level":"info","workflow":"agent-self-update","step":"self-update","msg":"update applied to version 0.2.0 for arch x86_64","event":"updated"}
+{"ts":1771467114,"level":"info","workflow":"agent-self-update","msg":"workflow completed","success":true,"duration_ms":1}
+{"ts":1771467116,"level":"info","msg":"pulling pending workflow from object storage"}
+{"ts":1771467116,"level":"info","workflow":"phase5-template","step":"run-check","msg":"executing step"}
+{"ts":1771467116,"level":"info","workflow":"phase5-template","step":"run-check","msg":"phase5 ok"}
+{"ts":1771467116,"level":"info","workflow":"phase5-template","msg":"workflow completed","success":true,"duration_ms":2}
+{"ts":1771467117,"level":"info","msg":"pulling pending workflow from object storage"}
+{"ts":1771467117,"level":"info","msg":"pulled config.toml (186 bytes)"}
+{"ts":1771467117,"level":"info","workflow":"smoke-run","step":"run-shell","msg":"executing step"}
+{"ts":1771467117,"level":"info","workflow":"smoke-run","step":"run-shell","msg":"hello matrix"}
+{"ts":1771467117,"level":"info","workflow":"smoke-run","step":"mock-uses","msg":"executing step"}
+{"ts":1771467117,"level":"info","workflow":"smoke-run","step":"mock-uses","msg":"mock says hi to matrix"}
+{"ts":1771467117,"level":"info","workflow":"smoke-run","msg":"workflow completed","success":true,"duration_ms":2}
+{"ts":1771467118,"level":"info","msg":"pulling pending workflow from object storage"}
+{"ts":1771467118,"level":"warn","msg":"no pending workflow found"}
+{"ts":1771467916,"level":"info","msg":"pulling pending workflow from object storage"}
+{"ts":1771467916,"level":"info","workflow":"phase5-template","step":"run-check","msg":"executing step"}
+{"ts":1771467916,"level":"info","workflow":"phase5-template","step":"run-check","msg":"phase5 ok"}
+{"ts":1771467916,"level":"info","workflow":"phase5-template","msg":"workflow completed","success":true,"duration_ms":1}
+{"ts":1771468789,"level":"info","msg":"pulling pending workflow from object storage"}
+{"ts":1771468789,"level":"info","msg":"pulled config.toml (186 bytes)"}
+{"ts":1771468789,"level":"info","workflow":"smoke-run","step":"run-shell","msg":"executing step"}
+{"ts":1771468789,"level":"info","workflow":"smoke-run","step":"run-shell","msg":"hello matrix"}
+{"ts":1771468789,"level":"info","workflow":"smoke-run","step":"mock-uses","msg":"executing step"}
+{"ts":1771468789,"level":"info","workflow":"smoke-run","step":"mock-uses","msg":"mock says hi to matrix"}
+{"ts":1771468789,"level":"info","workflow":"smoke-run","msg":"workflow completed","success":true,"duration_ms":1}
+{"ts":1771468790,"level":"info","msg":"pulling pending workflow from object storage"}
+{"ts":1771468790,"level":"warn","msg":"no pending workflow found"}
+{"ts":1771468791,"level":"info","msg":"pulling pending workflow from object storage"}
+{"ts":1771468791,"level":"info","workflow":"phase5-template","step":"run-check","msg":"executing step"}
+{"ts":1771468791,"level":"info","workflow":"phase5-template","step":"run-check","msg":"phase5 ok"}
+{"ts":1771468791,"level":"info","workflow":"phase5-template","msg":"workflow completed","success":true,"duration_ms":2}
+{"ts":1771468793,"level":"info","msg":"pulling pending workflow from object storage"}
+{"ts":1771468793,"level":"info","msg":"pulled config.toml (186 bytes)"}
+{"ts":1771468793,"level":"info","workflow":"agent-self-update","step":"self-update","msg":"executing step"}
+{"ts":1771468793,"level":"info","workflow":"agent-self-update","step":"self-update","msg":"update applied to version 0.2.0 for arch x86_64","event":"updated"}
+{"ts":1771468793,"level":"info","workflow":"agent-self-update","msg":"workflow completed","success":true,"duration_ms":2}
+{"ts":1771469505,"level":"info","msg":"pulling pending workflow from object storage"}
+{"ts":1771469506,"level":"warn","msg":"no pending workflow found"}
+{"ts":1771469583,"level":"info","msg":"pulling pending workflow from object storage"}
+{"ts":1771469585,"level":"info","workflow":"smoke-deploy","step":"Precheck","msg":"executing step"}
+{"ts":1771469585,"level":"info","workflow":"smoke-deploy","step":"Precheck","msg":"precheck for matrix"}
+{"ts":1771469585,"level":"info","workflow":"smoke-deploy","step":"Echo","msg":"executing step"}
+{"ts":1771469585,"level":"info","workflow":"smoke-deploy","step":"Echo","msg":"hello from workflow"}
+{"ts":1771469585,"level":"info","workflow":"smoke-deploy","step":"Conditional prod-only step","msg":"skipping step due to condition: env.TARGET == \"prod\"","event":"skipped","success":true,"duration_ms":0}
+{"ts":1771469585,"level":"info","workflow":"smoke-deploy","step":"Continue on error demo","msg":"executing step"}
+{"ts":1771469585,"level":"error","workflow":"smoke-deploy","step":"Continue on error demo","msg":"step execution failed: command failed with status exit status: 1: ","success":false}
+{"ts":1771469585,"level":"info","workflow":"smoke-deploy","step":"Still runs after continue_on_error","msg":"executing step"}
+{"ts":1771469585,"level":"info","workflow":"smoke-deploy","step":"Still runs after continue_on_error","msg":"completed with continue_on_error behavior"}
+{"ts":1771469585,"level":"info","workflow":"smoke-deploy","msg":"workflow completed","success":false,"duration_ms":6}
+{"ts":1771469651,"level":"info","msg":"pulling pending workflow from object storage"}
+{"ts":1771469653,"level":"info","workflow":"write-hello-file","step":"Write helloworld file in agent pwd","msg":"executing step"}
+{"ts":1771469653,"level":"info","workflow":"write-hello-file","step":"Verify file content","msg":"executing step"}
+{"ts":1771469653,"level":"info","workflow":"write-hello-file","msg":"workflow completed","success":true,"duration_ms":4}
+{"ts":1771469725,"level":"info","msg":"pulling pending workflow from object storage"}
+{"ts":1771469727,"level":"info","workflow":"verify-docker-minio","step":"Pull MinIO image","msg":"executing step"}
+{"ts":1771469730,"level":"info","workflow":"verify-docker-minio","step":"Pull MinIO image","msg":"latest: Pulling from minio/minio\nDigest: sha256:14cea493d9a34af32f524e538b8346cf79f3321eff8e708c1e2960462bd8936e\nStatus: Image is up to date for minio/minio:latest\ndocker.io/minio/minio:latest\n"}
+{"ts":1771469730,"level":"info","workflow":"verify-docker-minio","step":"Stop old container if exists","msg":"executing step"}
+{"ts":1771469730,"level":"error","workflow":"verify-docker-minio","step":"Stop old container if exists","msg":"step execution failed: docker failed with status exit status: 1: Error response from daemon: No such container: matrix-minio-verify","success":false}
+{"ts":1771469730,"level":"info","workflow":"verify-docker-minio","step":"Remove old container if exists","msg":"executing step"}
+{"ts":1771469730,"level":"info","workflow":"verify-docker-minio","step":"Start MinIO container","msg":"executing step"}
+{"ts":1771469730,"level":"error","workflow":"verify-docker-minio","step":"Start MinIO container","msg":"step execution failed: Start MinIO container with.labels.matrix must be string","success":false}
+{"ts":1771469730,"level":"info","workflow":"verify-docker-minio","msg":"workflow completed","success":false,"duration_ms":3043}
+{"ts":1771469797,"level":"info","msg":"pulling pending workflow from object storage"}
+{"ts":1771469799,"level":"info","workflow":"verify-docker-minio","step":"Pull MinIO image","msg":"executing step"}
+{"ts":1771469800,"level":"info","workflow":"verify-docker-minio","step":"Pull MinIO image","msg":"latest: Pulling from minio/minio\nDigest: sha256:14cea493d9a34af32f524e538b8346cf79f3321eff8e708c1e2960462bd8936e\nStatus: Image is up to date for minio/minio:latest\ndocker.io/minio/minio:latest\n"}
+{"ts":1771469800,"level":"info","workflow":"verify-docker-minio","step":"Stop old container if exists","msg":"executing step"}
+{"ts":1771469800,"level":"error","workflow":"verify-docker-minio","step":"Stop old container if exists","msg":"step execution failed: docker failed with status exit status: 1: Error response from daemon: No such container: matrix-minio-verify","success":false}
+{"ts":1771469800,"level":"info","workflow":"verify-docker-minio","step":"Remove old container if exists","msg":"executing step"}
+{"ts":1771469800,"level":"info","workflow":"verify-docker-minio","step":"Start MinIO container","msg":"executing step"}
+{"ts":1771469800,"level":"info","workflow":"verify-docker-minio","step":"Start MinIO container","msg":"977da10d9bb52cf8074c17a0f4a9448cfb6869f6497467018fb22c8256ce0cc1\n"}
+{"ts":1771469800,"level":"info","workflow":"verify-docker-minio","step":"Verify MinIO health endpoint","msg":"executing step"}
+{"ts":1771469800,"level":"error","workflow":"verify-docker-minio","step":"Verify MinIO health endpoint","msg":"step execution failed: command failed with status exit status: 56: curl: (56) Recv failure: Connection reset by peer","success":false}
+{"ts":1771469800,"level":"info","workflow":"verify-docker-minio","msg":"workflow completed","success":false,"duration_ms":1816}
+{"ts":1771469806,"level":"info","msg":"pulling pending workflow from object storage"}
+{"ts":1771469808,"level":"warn","msg":"no pending workflow found"}
+{"ts":1771469863,"level":"info","msg":"pulling pending workflow from object storage"}
+{"ts":1771469865,"level":"info","workflow":"verify-docker-minio","step":"Pull MinIO image","msg":"executing step"}
+{"ts":1771469867,"level":"info","workflow":"verify-docker-minio","step":"Pull MinIO image","msg":"latest: Pulling from minio/minio\nDigest: sha256:14cea493d9a34af32f524e538b8346cf79f3321eff8e708c1e2960462bd8936e\nStatus: Image is up to date for minio/minio:latest\ndocker.io/minio/minio:latest\n"}
+{"ts":1771469867,"level":"info","workflow":"verify-docker-minio","step":"Stop old container if exists","msg":"executing step"}
+{"ts":1771469867,"level":"info","workflow":"verify-docker-minio","step":"Stop old container if exists","msg":"Flag --time has been deprecated, use --timeout instead\nmatrix-minio-verify\n"}
+{"ts":1771469867,"level":"info","workflow":"verify-docker-minio","step":"Remove old container if exists","msg":"executing step"}
+{"ts":1771469867,"level":"info","workflow":"verify-docker-minio","step":"Remove old container if exists","msg":"matrix-minio-verify\n"}
+{"ts":1771469867,"level":"info","workflow":"verify-docker-minio","step":"Start MinIO container","msg":"executing step"}
+{"ts":1771469867,"level":"info","workflow":"verify-docker-minio","step":"Start MinIO container","msg":"8d28166edeb380f66c6573ffd59f32a7b3368f4935795e8dcbeeef5a12ff4826\n"}
+{"ts":1771469867,"level":"info","workflow":"verify-docker-minio","step":"Wait until MinIO is healthy","msg":"executing step"}
+{"ts":1771469897,"level":"error","workflow":"verify-docker-minio","step":"Wait until MinIO is healthy","msg":"step execution failed: command failed with status exit status: 1: curl: (56) Recv failure: Connection reset by peer\ncurl: (7) Failed to connect to 127.0.0.1 port 19000 after 0 ms: Could not connect to server\ncurl: (7) Failed to connect to 127.0.0.1 port 19000 after 0 ms: Could not connect to server\ncurl: (7) Failed to connect to 127.0.0.1 port 19000 after 0 ms: Could not connect to server\ncurl: (7) Failed to connect to 127.0.0.1 port 19000 after 0 ms: Could not connect to server\ncurl: (7) Failed to connect to 127.0.0.1 port 19000 after 0 ms: Could not connect to server\ncurl: (7) Failed to connect to 127.0.0.1 port 19000 after 0 ms: Could not connect to server\ncurl: (7) Failed to connect to 127.0.0.1 port 19000 after 0 ms: Could not connect to server\ncurl: (7) Failed to connect to 127.0.0.1 port 19000 after 0 ms: Could not connect to server\ncurl: (7) Failed to connect to 127.0.0.1 port 19000 after 0 ms: Could not connect to server\ncurl: (7) Failed to connect to 127.0.0.1 port 19000 after 0 ms: Could not connect to server\ncurl: (7) Failed to connect to 127.0.0.1 port 19000 after 0 ms: Could not connect to server\ncurl: (7) Failed to connect to 127.0.0.1 port 19000 after 0 ms: Could not connect to server\ncurl: (7) Failed to connect to 127.0.0.1 port 19000 after 0 ms: Could not connect to server\ncurl: (7) Failed to connect to 127.0.0.1 port 19000 after 0 ms: Could not connect to server\ncurl: (7) Failed to connect to 127.0.0.1 port 19000 after 0 ms: Could not connect to server\ncurl: (7) Failed to connect to 127.0.0.1 port 19000 after 0 ms: Could not connect to server\ncurl: (7) Failed to connect to 127.0.0.1 port 19000 after 0 ms: Could not connect to server\ncurl: (7) Failed to connect to 127.0.0.1 port 19000 after 0 ms: Could not connect to server\ncurl: (7) Failed to connect to 127.0.0.1 port 19000 after 0 ms: Could not connect to server\ncurl: (7) Failed to connect to 127.0.0.1 port 19000 after 0 ms: Could not connect to server\ncurl: (7) Failed to connect to 127.0.0.1 port 19000 after 0 ms: Could not connect to server\ncurl: (7) Failed to connect to 127.0.0.1 port 19000 after 0 ms: Could not connect to server\ncurl: (7) Failed to connect to 127.0.0.1 port 19000 after 0 ms: Could not connect to server\ncurl: (7) Failed to connect to 127.0.0.1 port 19000 after 0 ms: Could not connect to server\ncurl: (7) Failed to connect to 127.0.0.1 port 19000 after 0 ms: Could not connect to server\ncurl: (7) Failed to connect to 127.0.0.1 port 19000 after 0 ms: Could not connect to server\ncurl: (7) Failed to connect to 127.0.0.1 port 19000 after 0 ms: Could not connect to server\ncurl: (7) Failed to connect to 127.0.0.1 port 19000 after 0 ms: Could not connect to server\ncurl: (7) Failed to connect to 127.0.0.1 port 19000 after 0 ms: Could not connect to server","success":false}
+{"ts":1771469897,"level":"info","workflow":"verify-docker-minio","msg":"workflow completed","success":false,"duration_ms":31820}
+{"ts":1771469944,"level":"info","msg":"pulling pending workflow from object storage"}
+{"ts":1771469946,"level":"info","workflow":"verify-docker-minio","step":"Pull MinIO image","msg":"executing step"}
+{"ts":1771469947,"level":"info","workflow":"verify-docker-minio","step":"Pull MinIO image","msg":"latest: Pulling from minio/minio\nDigest: sha256:14cea493d9a34af32f524e538b8346cf79f3321eff8e708c1e2960462bd8936e\nStatus: Image is up to date for minio/minio:latest\ndocker.io/minio/minio:latest\n"}
+{"ts":1771469947,"level":"info","workflow":"verify-docker-minio","step":"Stop old container if exists","msg":"executing step"}
+{"ts":1771469947,"level":"info","workflow":"verify-docker-minio","step":"Stop old container if exists","msg":"Flag --time has been deprecated, use --timeout instead\nmatrix-minio-verify\n"}
+{"ts":1771469947,"level":"info","workflow":"verify-docker-minio","step":"Remove old container if exists","msg":"executing step"}
+{"ts":1771469947,"level":"info","workflow":"verify-docker-minio","step":"Remove old container if exists","msg":"matrix-minio-verify\n"}
+{"ts":1771469947,"level":"info","workflow":"verify-docker-minio","step":"Start MinIO container","msg":"executing step"}
+{"ts":1771469947,"level":"info","workflow":"verify-docker-minio","step":"Start MinIO container","msg":"78c5a17471cbf191baafa1578f6fbe48d6f2994ca3570fda664cac9c81c50ade\n"}
+{"ts":1771469947,"level":"info","workflow":"verify-docker-minio","step":"Wait until MinIO is healthy","msg":"executing step"}
+{"ts":1771469978,"level":"error","workflow":"verify-docker-minio","step":"Wait until MinIO is healthy","msg":"step execution failed: command failed with status exit status: 1: curl: (56) Recv failure: Connection reset by peer\ncurl: (7) Failed to connect to 127.0.0.1 port 19000 after 0 ms: Could not connect to server\ncurl: (7) Failed to connect to 127.0.0.1 port 19000 after 0 ms: Could not connect to server\ncurl: (7) Failed to connect to 127.0.0.1 port 19000 after 0 ms: Could not connect to server\ncurl: (7) Failed to connect to 127.0.0.1 port 19000 after 0 ms: Could not connect to server\ncurl: (7) Failed to connect to 127.0.0.1 port 19000 after 0 ms: Could not connect to server\ncurl: (7) Failed to connect to 127.0.0.1 port 19000 after 0 ms: Could not connect to server\ncurl: (7) Failed to connect to 127.0.0.1 port 19000 after 0 ms: Could not connect to server\ncurl: (7) Failed to connect to 127.0.0.1 port 19000 after 0 ms: Could not connect to server\ncurl: (7) Failed to connect to 127.0.0.1 port 19000 after 0 ms: Could not connect to server\ncurl: (7) Failed to connect to 127.0.0.1 port 19000 after 0 ms: Could not connect to server\ncurl: (7) Failed to connect to 127.0.0.1 port 19000 after 0 ms: Could not connect to server\ncurl: (7) Failed to connect to 127.0.0.1 port 19000 after 0 ms: Could not connect to server\ncurl: (7) Failed to connect to 127.0.0.1 port 19000 after 0 ms: Could not connect to server\ncurl: (7) Failed to connect to 127.0.0.1 port 19000 after 0 ms: Could not connect to server\ncurl: (7) Failed to connect to 127.0.0.1 port 19000 after 0 ms: Could not connect to server\ncurl: (7) Failed to connect to 127.0.0.1 port 19000 after 0 ms: Could not connect to server\ncurl: (7) Failed to connect to 127.0.0.1 port 19000 after 0 ms: Could not connect to server\ncurl: (7) Failed to connect to 127.0.0.1 port 19000 after 0 ms: Could not connect to server\ncurl: (7) Failed to connect to 127.0.0.1 port 19000 after 0 ms: Could not connect to server\ncurl: (7) Failed to connect to 127.0.0.1 port 19000 after 0 ms: Could not connect to server\ncurl: (7) Failed to connect to 127.0.0.1 port 19000 after 0 ms: Could not connect to server\ncurl: (7) Failed to connect to 127.0.0.1 port 19000 after 0 ms: Could not connect to server\ncurl: (7) Failed to connect to 127.0.0.1 port 19000 after 0 ms: Could not connect to server\ncurl: (7) Failed to connect to 127.0.0.1 port 19000 after 0 ms: Could not connect to server\ncurl: (7) Failed to connect to 127.0.0.1 port 19000 after 0 ms: Could not connect to server\ncurl: (7) Failed to connect to 127.0.0.1 port 19000 after 0 ms: Could not connect to server\ncurl: (7) Failed to connect to 127.0.0.1 port 19000 after 0 ms: Could not connect to server\ncurl: (7) Failed to connect to 127.0.0.1 port 19000 after 0 ms: Could not connect to server\ncurl: (7) Failed to connect to 127.0.0.1 port 19000 after 0 ms: Could not connect to server","success":false}
+{"ts":1771469978,"level":"info","workflow":"verify-docker-minio","msg":"workflow completed","success":false,"duration_ms":31888}
+{"ts":1771470019,"level":"info","msg":"pulling pending workflow from object storage"}
+{"ts":1771470021,"level":"info","workflow":"verify-docker-minio","step":"Pull MinIO image","msg":"executing step"}
+{"ts":1771470023,"level":"info","workflow":"verify-docker-minio","step":"Pull MinIO image","msg":"latest: Pulling from minio/minio\nDigest: sha256:14cea493d9a34af32f524e538b8346cf79f3321eff8e708c1e2960462bd8936e\nStatus: Image is up to date for minio/minio:latest\ndocker.io/minio/minio:latest\n"}
+{"ts":1771470023,"level":"info","workflow":"verify-docker-minio","step":"Stop old container if exists","msg":"executing step"}
+{"ts":1771470023,"level":"info","workflow":"verify-docker-minio","step":"Stop old container if exists","msg":"Flag --time has been deprecated, use --timeout instead\nmatrix-minio-verify\n"}
+{"ts":1771470023,"level":"info","workflow":"verify-docker-minio","step":"Remove old container if exists","msg":"executing step"}
+{"ts":1771470023,"level":"info","workflow":"verify-docker-minio","step":"Remove old container if exists","msg":"matrix-minio-verify\n"}
+{"ts":1771470023,"level":"info","workflow":"verify-docker-minio","step":"Start MinIO container","msg":"executing step"}
+{"ts":1771470023,"level":"info","workflow":"verify-docker-minio","step":"Start MinIO container","msg":"2af0b1bfc405cecac04d8b825a146a3c6469a66cfb12f4393df6b3dd48553f13\n"}
+{"ts":1771470023,"level":"info","workflow":"verify-docker-minio","step":"Wait until MinIO is healthy","msg":"executing step"}
+{"ts":1771470054,"level":"error","workflow":"verify-docker-minio","step":"Wait until MinIO is healthy","msg":"step execution failed: command failed with status exit status: 1: curl: (56) Recv failure: Connection reset by peer\ncurl: (56) Recv failure: Connection reset by peer\ncurl: (7) Failed to connect to 127.0.0.1 port 19000 after 0 ms: Could not connect to server\ncurl: (7) Failed to connect to 127.0.0.1 port 19000 after 0 ms: Could not connect to server\ncurl: (7) Failed to connect to 127.0.0.1 port 19000 after 0 ms: Could not connect to server\ncurl: (7) Failed to connect to 127.0.0.1 port 19000 after 0 ms: Could not connect to server\ncurl: (7) Failed to connect to 127.0.0.1 port 19000 after 0 ms: Could not connect to server\ncurl: (7) Failed to connect to 127.0.0.1 port 19000 after 0 ms: Could not connect to server\ncurl: (7) Failed to connect to 127.0.0.1 port 19000 after 0 ms: Could not connect to server\ncurl: (7) Failed to connect to 127.0.0.1 port 19000 after 0 ms: Could not connect to server\ncurl: (7) Failed to connect to 127.0.0.1 port 19000 after 0 ms: Could not connect to server\ncurl: (7) Failed to connect to 127.0.0.1 port 19000 after 0 ms: Could not connect to server\ncurl: (7) Failed to connect to 127.0.0.1 port 19000 after 0 ms: Could not connect to server\ncurl: (7) Failed to connect to 127.0.0.1 port 19000 after 0 ms: Could not connect to server\ncurl: (7) Failed to connect to 127.0.0.1 port 19000 after 0 ms: Could not connect to server\ncurl: (7) Failed to connect to 127.0.0.1 port 19000 after 0 ms: Could not connect to server\ncurl: (7) Failed to connect to 127.0.0.1 port 19000 after 0 ms: Could not connect to server\ncurl: (7) Failed to connect to 127.0.0.1 port 19000 after 0 ms: Could not connect to server\ncurl: (7) Failed to connect to 127.0.0.1 port 19000 after 0 ms: Could not connect to server\ncurl: (7) Failed to connect to 127.0.0.1 port 19000 after 0 ms: Could not connect to server\ncurl: (7) Failed to connect to 127.0.0.1 port 19000 after 0 ms: Could not connect to server\ncurl: (7) Failed to connect to 127.0.0.1 port 19000 after 0 ms: Could not connect to server\ncurl: (7) Failed to connect to 127.0.0.1 port 19000 after 0 ms: Could not connect to server\ncurl: (7) Failed to connect to 127.0.0.1 port 19000 after 0 ms: Could not connect to server\ncurl: (7) Failed to connect to 127.0.0.1 port 19000 after 0 ms: Could not connect to server\ncurl: (7) Failed to connect to 127.0.0.1 port 19000 after 0 ms: Could not connect to server\ncurl: (7) Failed to connect to 127.0.0.1 port 19000 after 0 ms: Could not connect to server\ncurl: (7) Failed to connect to 127.0.0.1 port 19000 after 0 ms: Could not connect to server\ncurl: (7) Failed to connect to 127.0.0.1 port 19000 after 0 ms: Could not connect to server\ncurl: (7) Failed to connect to 127.0.0.1 port 19000 after 0 ms: Could not connect to server","success":false}
+{"ts":1771470054,"level":"info","workflow":"verify-docker-minio","msg":"workflow completed","success":false,"duration_ms":32465}
+{"ts":1771470103,"level":"info","msg":"pulling pending workflow from object storage"}
+{"ts":1771470105,"level":"info","workflow":"verify-docker-minio","step":"Pull MinIO image","msg":"executing step"}
+{"ts":1771470107,"level":"info","workflow":"verify-docker-minio","step":"Pull MinIO image","msg":"latest: Pulling from minio/minio\nDigest: sha256:14cea493d9a34af32f524e538b8346cf79f3321eff8e708c1e2960462bd8936e\nStatus: Image is up to date for minio/minio:latest\ndocker.io/minio/minio:latest\n"}
+{"ts":1771470107,"level":"info","workflow":"verify-docker-minio","step":"Stop old container if exists","msg":"executing step"}
+{"ts":1771470107,"level":"info","workflow":"verify-docker-minio","step":"Stop old container if exists","msg":"Flag --time has been deprecated, use --timeout instead\nmatrix-minio-verify\n"}
+{"ts":1771470107,"level":"info","workflow":"verify-docker-minio","step":"Remove old container if exists","msg":"executing step"}
+{"ts":1771470107,"level":"info","workflow":"verify-docker-minio","step":"Remove old container if exists","msg":"matrix-minio-verify\n"}
+{"ts":1771470107,"level":"info","workflow":"verify-docker-minio","step":"Start MinIO container","msg":"executing step"}
+{"ts":1771470107,"level":"info","workflow":"verify-docker-minio","step":"Start MinIO container","msg":"e3b244ec8f89cbf49f83c6987a5667d4867bfe4beceb52bcebf74a15d222aa77\n"}
+{"ts":1771470107,"level":"info","workflow":"verify-docker-minio","step":"Wait until MinIO is healthy","msg":"executing step"}
+{"ts":1771470137,"level":"error","workflow":"verify-docker-minio","step":"Wait until MinIO is healthy","msg":"step execution failed: command failed with status exit status: 1: curl: (56) Recv failure: Connection reset by peer\ncurl: (7) Failed to connect to 127.0.0.1 port 29000 after 0 ms: Could not connect to server\ncurl: (7) Failed to connect to 127.0.0.1 port 29000 after 0 ms: Could not connect to server\ncurl: (7) Failed to connect to 127.0.0.1 port 29000 after 0 ms: Could not connect to server\ncurl: (7) Failed to connect to 127.0.0.1 port 29000 after 0 ms: Could not connect to server\ncurl: (7) Failed to connect to 127.0.0.1 port 29000 after 0 ms: Could not connect to server\ncurl: (7) Failed to connect to 127.0.0.1 port 29000 after 0 ms: Could not connect to server\ncurl: (7) Failed to connect to 127.0.0.1 port 29000 after 0 ms: Could not connect to server\ncurl: (7) Failed to connect to 127.0.0.1 port 29000 after 0 ms: Could not connect to server\ncurl: (7) Failed to connect to 127.0.0.1 port 29000 after 0 ms: Could not connect to server\ncurl: (7) Failed to connect to 127.0.0.1 port 29000 after 0 ms: Could not connect to server\ncurl: (7) Failed to connect to 127.0.0.1 port 29000 after 0 ms: Could not connect to server\ncurl: (7) Failed to connect to 127.0.0.1 port 29000 after 0 ms: Could not connect to server\ncurl: (7) Failed to connect to 127.0.0.1 port 29000 after 0 ms: Could not connect to server\ncurl: (7) Failed to connect to 127.0.0.1 port 29000 after 0 ms: Could not connect to server\ncurl: (7) Failed to connect to 127.0.0.1 port 29000 after 0 ms: Could not connect to server\ncurl: (7) Failed to connect to 127.0.0.1 port 29000 after 0 ms: Could not connect to server\ncurl: (7) Failed to connect to 127.0.0.1 port 29000 after 0 ms: Could not connect to server\ncurl: (7) Failed to connect to 127.0.0.1 port 29000 after 0 ms: Could not connect to server\ncurl: (7) Failed to connect to 127.0.0.1 port 29000 after 0 ms: Could not connect to server\ncurl: (7) Failed to connect to 127.0.0.1 port 29000 after 0 ms: Could not connect to server\ncurl: (7) Failed to connect to 127.0.0.1 port 29000 after 0 ms: Could not connect to server\ncurl: (7) Failed to connect to 127.0.0.1 port 29000 after 0 ms: Could not connect to server\ncurl: (7) Failed to connect to 127.0.0.1 port 29000 after 0 ms: Could not connect to server\ncurl: (7) Failed to connect to 127.0.0.1 port 29000 after 0 ms: Could not connect to server\ncurl: (7) Failed to connect to 127.0.0.1 port 29000 after 0 ms: Could not connect to server\ncurl: (7) Failed to connect to 127.0.0.1 port 29000 after 0 ms: Could not connect to server\ncurl: (7) Failed to connect to 127.0.0.1 port 29000 after 0 ms: Could not connect to server\ncurl: (7) Failed to connect to 127.0.0.1 port 29000 after 0 ms: Could not connect to server\ncurl: (7) Failed to connect to 127.0.0.1 port 29000 after 0 ms: Could not connect to server","success":false}
+{"ts":1771470137,"level":"info","workflow":"verify-docker-minio","msg":"workflow completed","success":false,"duration_ms":31796}
+{"ts":1771470140,"level":"info","msg":"pulling pending workflow from object storage"}
+{"ts":1771470141,"level":"warn","msg":"no pending workflow found"}
+{"ts":1771921388,"level":"info","msg":"pulling pending workflow from object storage"}
+{"ts":1771921388,"level":"info","workflow":"phase5-template","step":"run-check","msg":"executing step"}
+{"ts":1771921388,"level":"info","workflow":"phase5-template","step":"run-check","msg":"phase5 ok","event":"stdout"}
+{"ts":1771921388,"level":"info","workflow":"phase5-template","msg":"workflow completed","success":true,"duration_ms":1}
+{"ts":1771921389,"level":"info","msg":"pulling pending workflow from object storage"}
+{"ts":1771921390,"level":"info","msg":"pulling pending workflow from object storage"}
+{"ts":1771921390,"level":"info","msg":"pulled config.toml (186 bytes)"}
+{"ts":1771921390,"level":"info","workflow":"agent-self-update","step":"self-update","msg":"executing step"}
+{"ts":1771921390,"level":"info","workflow":"agent-self-update","step":"self-update","msg":"update applied to version 0.2.0 for arch x86_64","event":"updated"}
+{"ts":1771921390,"level":"info","workflow":"agent-self-update","msg":"workflow completed","success":true,"duration_ms":3}
+{"ts":1771921393,"level":"info","msg":"pulling pending workflow from object storage"}
+{"ts":1771921393,"level":"info","msg":"pulled config.toml (186 bytes)"}
+{"ts":1771921393,"level":"info","workflow":"smoke-run","step":"run-shell","msg":"executing step"}
+{"ts":1771921393,"level":"info","workflow":"smoke-run","step":"run-shell","msg":"hello matrix","event":"stdout"}
+{"ts":1771921393,"level":"info","workflow":"smoke-run","step":"mock-uses","msg":"executing step"}
+{"ts":1771921393,"level":"info","workflow":"smoke-run","step":"mock-uses","msg":"mock says hi to matrix"}
+{"ts":1771921393,"level":"info","workflow":"smoke-run","msg":"workflow completed","success":true,"duration_ms":1}
+{"ts":1771921992,"level":"info","msg":"pulling pending workflow from object storage","seq":1}
+{"ts":1771921992,"level":"info","msg":"pulled config.toml (186 bytes)","seq":2}
+{"ts":1771921992,"level":"info","workflow":"smoke-run","step":"run-shell","msg":"executing step","run_id":"smoke-run-1771921992611","seq":3}
+{"ts":1771921992,"level":"info","workflow":"smoke-run","step":"run-shell","msg":"hello matrix","event":"stdout","run_id":"smoke-run-1771921992611","seq":4}
+{"ts":1771921992,"level":"info","workflow":"smoke-run","step":"mock-uses","msg":"executing step","run_id":"smoke-run-1771921992611","seq":5}
+{"ts":1771921992,"level":"info","workflow":"smoke-run","step":"mock-uses","msg":"mock says hi to matrix","run_id":"smoke-run-1771921992611","seq":6}
+{"ts":1771921992,"level":"info","workflow":"smoke-run","msg":"workflow completed","success":true,"duration_ms":4,"run_id":"smoke-run-1771921992611","seq":7}
+{"ts":1771921994,"level":"info","msg":"pulling pending workflow from object storage","seq":1}
+{"ts":1771921994,"level":"info","msg":"pulled config.toml (186 bytes)","seq":2}
+{"ts":1771921994,"level":"info","workflow":"agent-self-update","step":"self-update","msg":"executing step","run_id":"agent-self-update-1771921994163","seq":3}
+{"ts":1771921994,"level":"info","workflow":"agent-self-update","step":"self-update","msg":"update applied to version 0.2.0 for arch x86_64","event":"updated","run_id":"agent-self-update-1771921994163","seq":4}
+{"ts":1771921994,"level":"info","workflow":"agent-self-update","msg":"workflow completed","success":true,"duration_ms":3,"run_id":"agent-self-update-1771921994163","seq":5}
+{"ts":1771921995,"level":"info","msg":"pulling pending workflow from object storage","seq":1}
+{"ts":1771921995,"level":"warn","msg":"no pending workflow found","seq":2}
+{"ts":1771921997,"level":"info","msg":"pulling pending workflow from object storage","seq":1}
+{"ts":1771921997,"level":"info","workflow":"phase5-template","step":"run-check","msg":"executing step","run_id":"phase5-template-1771921997264","seq":2}
+{"ts":1771921997,"level":"info","workflow":"phase5-template","step":"run-check","msg":"phase5 ok","event":"stdout","run_id":"phase5-template-1771921997264","seq":3}
+{"ts":1771921997,"level":"info","workflow":"phase5-template","msg":"workflow completed","success":true,"duration_ms":2,"run_id":"phase5-template-1771921997264","seq":4}
+{"ts":1771922129,"level":"info","msg":"pulling pending workflow from object storage","seq":1}
+{"ts":1771922129,"level":"info","workflow":"phase5-template","step":"run-check","msg":"executing step","run_id":"phase5-template-1771922129060","seq":2}
+{"ts":1771922129,"level":"info","workflow":"phase5-template","step":"run-check","msg":"phase5 ok","event":"stdout","run_id":"phase5-template-1771922129060","seq":3}
+{"ts":1771922129,"level":"info","workflow":"phase5-template","msg":"workflow completed","success":true,"duration_ms":1,"run_id":"phase5-template-1771922129060","seq":4}
+{"ts":1771922130,"level":"info","msg":"pulling pending workflow from object storage","seq":1}
+{"ts":1771922130,"level":"warn","msg":"no pending workflow found","seq":2}
+{"ts":1771922131,"level":"info","msg":"pulling pending workflow from object storage","seq":1}
+{"ts":1771922131,"level":"info","workflow":"attempt-5-run","step":"echo-1","msg":"executing step","run_id":"attempt-5-run-1771922131620","seq":2}
+{"ts":1771922131,"level":"info","workflow":"attempt-5-run","step":"echo-1","msg":"attempt5-alpha","event":"stdout","run_id":"attempt-5-run-1771922131620","seq":3}
+{"ts":1771922131,"level":"info","workflow":"attempt-5-run","step":"echo-2","msg":"executing step","run_id":"attempt-5-run-1771922131620","seq":4}
+{"ts":1771922131,"level":"info","workflow":"attempt-5-run","step":"echo-2","msg":"attempt5-beta","event":"stdout","run_id":"attempt-5-run-1771922131620","seq":5}
+{"ts":1771922131,"level":"info","workflow":"attempt-5-run","msg":"workflow completed","success":true,"duration_ms":5,"run_id":"attempt-5-run-1771922131620","seq":6}
+{"ts":1771922133,"level":"info","msg":"pulling pending workflow from object storage","seq":1}
+{"ts":1771922133,"level":"info","msg":"pulled config.toml (186 bytes)","seq":2}
+{"ts":1771922133,"level":"info","workflow":"smoke-run","step":"run-shell","msg":"executing step","run_id":"smoke-run-1771922133077","seq":3}
+{"ts":1771922133,"level":"info","workflow":"smoke-run","step":"run-shell","msg":"hello matrix","event":"stdout","run_id":"smoke-run-1771922133077","seq":4}
+{"ts":1771922133,"level":"info","workflow":"smoke-run","step":"mock-uses","msg":"executing step","run_id":"smoke-run-1771922133077","seq":5}
+{"ts":1771922133,"level":"info","workflow":"smoke-run","step":"mock-uses","msg":"mock says hi to matrix","run_id":"smoke-run-1771922133077","seq":6}
+{"ts":1771922133,"level":"info","workflow":"smoke-run","msg":"workflow completed","success":true,"duration_ms":1,"run_id":"smoke-run-1771922133077","seq":7}
+{"ts":1771922134,"level":"info","msg":"pulling pending workflow from object storage","seq":1}
+{"ts":1771922134,"level":"info","msg":"pulled config.toml (186 bytes)","seq":2}
+{"ts":1771922134,"level":"info","workflow":"agent-self-update","step":"self-update","msg":"executing step","run_id":"agent-self-update-1771922134730","seq":3}
+{"ts":1771922134,"level":"info","workflow":"agent-self-update","step":"self-update","msg":"update applied to version 0.2.0 for arch x86_64","event":"updated","run_id":"agent-self-update-1771922134730","seq":4}
+{"ts":1771922134,"level":"info","workflow":"agent-self-update","msg":"workflow completed","success":true,"duration_ms":4,"run_id":"agent-self-update-1771922134730","seq":5}
+{"ts":1771922728,"level":"info","msg":"pulling pending workflow from object storage","seq":1}
+{"ts":1771922730,"level":"warn","msg":"no pending workflow found","seq":2}
+{"ts":1771922773,"level":"info","msg":"pulling pending workflow from object storage","seq":3}
+{"ts":1771922774,"level":"info","workflow":"write-hello-file","step":"Write helloworld file in agent pwd","msg":"executing step","run_id":"write-hello-file-1771922774828","seq":4}
+{"ts":1771922774,"level":"info","workflow":"write-hello-file","step":"Verify file content","msg":"executing step","run_id":"write-hello-file-1771922774828","seq":5}
+{"ts":1771922774,"level":"info","workflow":"write-hello-file","msg":"workflow completed","success":true,"duration_ms":3,"run_id":"write-hello-file-1771922774828","seq":6}
+{"ts":1771923029,"level":"info","msg":"pulling pending workflow from object storage","seq":7}
+{"ts":1771923032,"level":"warn","msg":"no pending workflow found","seq":8}
+{"ts":1771923329,"level":"info","msg":"pulling pending workflow from object storage","seq":9}
+{"ts":1771923331,"level":"warn","msg":"no pending workflow found","seq":10}
+{"ts":1771923630,"level":"info","msg":"pulling pending workflow from object storage","seq":11}
+{"ts":1771923633,"level":"warn","msg":"no pending workflow found","seq":12}
+{"ts":1771923931,"level":"info","msg":"pulling pending workflow from object storage","seq":13}
+{"ts":1771923934,"level":"warn","msg":"no pending workflow found","seq":14}
+{"ts":1771924231,"level":"info","msg":"pulling pending workflow from object storage","seq":15}
+{"ts":1771924234,"level":"warn","msg":"no pending workflow found","seq":16}
+{"ts":1771924531,"level":"info","msg":"pulling pending workflow from object storage","seq":17}
+{"ts":1771924534,"level":"warn","msg":"no pending workflow found","seq":18}
+{"ts":1771924676,"level":"info","msg":"pulling pending workflow from object storage","seq":1}
+{"ts":1771924678,"level":"warn","msg":"no pending workflow found","seq":2}
+{"ts":1771924686,"level":"info","msg":"pulling pending workflow from object storage","seq":3}
+{"ts":1771924688,"level":"info","workflow":"write-hello-file","step":"Write helloworld file in agent pwd","msg":"executing step","run_id":"write-hello-file-1771924688571","seq":4}
+{"ts":1771924688,"level":"info","workflow":"write-hello-file","step":"Write helloworld file in agent pwd","msg":"$ printf 'helloworld\n' > hello.txt","event":"command","run_id":"write-hello-file-1771924688571","seq":5}
+{"ts":1771924688,"level":"info","workflow":"write-hello-file","step":"Verify file content","msg":"executing step","run_id":"write-hello-file-1771924688571","seq":6}
+{"ts":1771924688,"level":"info","workflow":"write-hello-file","step":"Verify file content","msg":"$ test \"$(cat hello.txt)\" = \"helloworld\"","event":"command","run_id":"write-hello-file-1771924688571","seq":7}
+{"ts":1771924688,"level":"info","workflow":"write-hello-file","msg":"workflow completed","success":true,"duration_ms":4,"run_id":"write-hello-file-1771924688571","seq":8}
+{"ts":1771924789,"level":"info","msg":"pulling pending workflow from object storage","seq":1}
+{"ts":1771924790,"level":"warn","msg":"no pending workflow found","seq":2}
+{"ts":1771924797,"level":"info","msg":"pulling pending workflow from object storage","seq":3}
+{"ts":1771924799,"level":"info","workflow":"write-hello-file","step":"Write helloworld file in agent pwd","msg":"executing step","run_id":"write-hello-file-1771924799041","seq":4}
+{"ts":1771924799,"level":"info","workflow":"write-hello-file","step":"Write helloworld file in agent pwd","msg":"$ printf 'helloworld\n' > hello.txt","event":"command","run_id":"write-hello-file-1771924799041","seq":5}
+{"ts":1771924799,"level":"info","workflow":"write-hello-file","step":"Verify file content","msg":"executing step","run_id":"write-hello-file-1771924799041","seq":6}
+{"ts":1771924799,"level":"info","workflow":"write-hello-file","step":"Verify file content","msg":"$ test \"$(cat hello.txt)\" = \"helloworld\"","event":"command","run_id":"write-hello-file-1771924799041","seq":7}
+{"ts":1771924799,"level":"info","workflow":"write-hello-file","msg":"workflow completed","success":true,"duration_ms":4,"run_id":"write-hello-file-1771924799041","seq":8}
+{"ts":1771924849,"level":"info","msg":"pulling pending workflow from object storage","seq":9}
+{"ts":1771924852,"level":"info","workflow":"inline-complex-smoke","step":"Prepare and annotate","msg":"executing step","run_id":"inline-complex-smoke-1771924852995","seq":10}
+{"ts":1771924852,"level":"info","workflow":"inline-complex-smoke","step":"Prepare and annotate","msg":"$ echo \"::group::prepare matrix\"\necho \"start prepare\"\necho \"::notice title=prepare::setting up matrix\"\necho \"::add-mask::***\"\necho \"token should be masked: ***\"\necho \"::endgroup::\"\n","event":"command","run_id":"inline-complex-smoke-1771924852995","seq":11}
+{"ts":1771924852,"level":"info","workflow":"inline-complex-smoke","step":"Prepare and annotate","msg":"prepare matrix","event":"group_start","success":true,"run_id":"inline-complex-smoke-1771924852995","seq":12}
+{"ts":1771924852,"level":"info","workflow":"inline-complex-smoke","step":"Prepare and annotate","msg":"start prepare","event":"stdout","run_id":"inline-complex-smoke-1771924852995","seq":13}
+{"ts":1771924852,"level":"info","workflow":"inline-complex-smoke","step":"Prepare and annotate","msg":"::notice title=prepare::setting up matrix","event":"annotation_notice","success":true,"run_id":"inline-complex-smoke-1771924852995","seq":14}
+{"ts":1771924852,"level":"debug","workflow":"inline-complex-smoke","step":"Prepare and annotate","msg":"registered log mask","event":"mask_added","success":true,"run_id":"inline-complex-smoke-1771924852995","seq":15}
+{"ts":1771924852,"level":"info","workflow":"inline-complex-smoke","step":"Prepare and annotate","msg":"token should be masked: ***","event":"stdout","run_id":"inline-complex-smoke-1771924852995","seq":16}
+{"ts":1771924852,"level":"info","workflow":"inline-complex-smoke","step":"Prepare and annotate","msg":"end group","event":"group_end","success":true,"run_id":"inline-complex-smoke-1771924852995","seq":17}
+{"ts":1771924852,"level":"info","workflow":"inline-complex-smoke","step":"Write hello file","msg":"executing step","run_id":"inline-complex-smoke-1771924852995","seq":18}
+{"ts":1771924852,"level":"info","workflow":"inline-complex-smoke","step":"Write hello file","msg":"$ printf 'helloworld\n' > hello.txt\necho \"::notice file=hello.txt,line=1,title=file-written::hello.txt generated\"\n","event":"command","run_id":"inline-complex-smoke-1771924852995","seq":19}
+{"ts":1771924853,"level":"info","workflow":"inline-complex-smoke","step":"Write hello file","msg":"::notice file=hello.txt,line=1,title=file-written::hello.txt generated","event":"annotation_notice","success":true,"run_id":"inline-complex-smoke-1771924852995","seq":20}
+{"ts":1771924853,"level":"info","workflow":"inline-complex-smoke","step":"Validate hello content","msg":"executing step","run_id":"inline-complex-smoke-1771924852995","seq":21}
+{"ts":1771924853,"level":"info","workflow":"inline-complex-smoke","step":"Validate hello content","msg":"$ test \"$(cat hello.txt)\" = \"helloworld\"\necho \"content verified\"\n","event":"command","run_id":"inline-complex-smoke-1771924852995","seq":22}
+{"ts":1771924853,"level":"info","workflow":"inline-complex-smoke","step":"Validate hello content","msg":"content verified","event":"stdout","run_id":"inline-complex-smoke-1771924852995","seq":23}
+{"ts":1771924853,"level":"info","workflow":"inline-complex-smoke","step":"Intentional failure but continue","msg":"executing step","run_id":"inline-complex-smoke-1771924852995","seq":24}
+{"ts":1771924853,"level":"info","workflow":"inline-complex-smoke","step":"Intentional failure but continue","msg":"$ echo \"::warning title=expected-failure::this step fails on purpose\"\nexit 7\n","event":"command","run_id":"inline-complex-smoke-1771924852995","seq":25}
+{"ts":1771924853,"level":"warn","workflow":"inline-complex-smoke","step":"Intentional failure but continue","msg":"::warning title=expected-failure::this step fails on purpose","event":"annotation_warning","success":true,"run_id":"inline-complex-smoke-1771924852995","seq":26}
+{"ts":1771924853,"level":"error","workflow":"inline-complex-smoke","step":"Intentional failure but continue","msg":"step execution failed: command failed with status exit status: 7","success":false,"run_id":"inline-complex-smoke-1771924852995","seq":27}
+{"ts":1771924853,"level":"info","workflow":"inline-complex-smoke","step":"Runs after failure","msg":"executing step","run_id":"inline-complex-smoke-1771924852995","seq":28}
+{"ts":1771924853,"level":"info","workflow":"inline-complex-smoke","step":"Runs after failure","msg":"$ echo \"previous step failed but workflow continues\"\n","event":"command","run_id":"inline-complex-smoke-1771924852995","seq":29}
+{"ts":1771924853,"level":"info","workflow":"inline-complex-smoke","step":"Runs after failure","msg":"previous step failed but workflow continues","event":"stdout","run_id":"inline-complex-smoke-1771924852995","seq":30}
+{"ts":1771924853,"level":"info","workflow":"inline-complex-smoke","step":"Conditional skip example","msg":"skipping step due to condition: env.TARGET_ENV == \"prod\"","event":"skipped","success":true,"duration_ms":0,"run_id":"inline-complex-smoke-1771924852995","seq":31}
+{"ts":1771924853,"level":"info","workflow":"inline-complex-smoke","step":"Finish","msg":"executing step","run_id":"inline-complex-smoke-1771924852995","seq":32}
+{"ts":1771924853,"level":"info","workflow":"inline-complex-smoke","step":"Finish","msg":"$ echo \"::notice title=done::inline complex workflow finished\"\n","event":"command","run_id":"inline-complex-smoke-1771924852995","seq":33}
+{"ts":1771924853,"level":"info","workflow":"inline-complex-smoke","step":"Finish","msg":"::notice title=done::inline complex workflow finished","event":"annotation_notice","success":true,"run_id":"inline-complex-smoke-1771924852995","seq":34}
+{"ts":1771924853,"level":"info","workflow":"inline-complex-smoke","msg":"workflow completed","success":false,"duration_ms":11,"run_id":"inline-complex-smoke-1771924852995","seq":35}
+{"ts":1771924940,"level":"info","msg":"pulling pending workflow from object storage","seq":36}
+{"ts":1771924941,"level":"info","workflow":"self-test-matrix","step":"Run matrix-agent tests","msg":"executing step","run_id":"self-test-matrix-1771924941948","seq":37}
+{"ts":1771924941,"level":"info","workflow":"self-test-matrix","step":"Run matrix-agent tests","msg":"$ set -e\ncd /home/lucas/code/matrix\necho \"::group::matrix-agent tests\"\ncargo test -p matrix-agent\necho \"::endgroup::\"\n","event":"command","run_id":"self-test-matrix-1771924941948","seq":38}
+{"ts":1771924941,"level":"info","workflow":"self-test-matrix","step":"Run matrix-agent tests","msg":"matrix-agent tests","event":"group_start","success":true,"run_id":"self-test-matrix-1771924941948","seq":39}
+{"ts":1771924941,"level":"warn","workflow":"self-test-matrix","step":"Run matrix-agent tests","msg":"warning: `/home/lucas/.cargo/config` is deprecated in favor of `config.toml`","event":"stderr","run_id":"self-test-matrix-1771924941948","seq":40}
+{"ts":1771924941,"level":"warn","workflow":"self-test-matrix","step":"Run matrix-agent tests","msg":"  |","event":"stderr","run_id":"self-test-matrix-1771924941948","seq":41}
+{"ts":1771924941,"level":"warn","workflow":"self-test-matrix","step":"Run matrix-agent tests","msg":"  = help: if you need to support cargo 1.38 or earlier, you can symlink `config` to `config.toml`","event":"stderr","run_id":"self-test-matrix-1771924941948","seq":42}
+{"ts":1771924942,"level":"warn","workflow":"self-test-matrix","step":"Run matrix-agent tests","msg":"    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.09s","event":"stderr","run_id":"self-test-matrix-1771924941948","seq":43}
+{"ts":1771924942,"level":"warn","workflow":"self-test-matrix","step":"Run matrix-agent tests","msg":"     Running unittests src/main.rs (target/debug/deps/matrix_agent-1241d5b3b154b5e5)","event":"stderr","run_id":"self-test-matrix-1771924941948","seq":44}
+{"ts":1771924942,"level":"info","workflow":"self-test-matrix","step":"Run matrix-agent tests","msg":"running 36 tests","event":"stdout","run_id":"self-test-matrix-1771924941948","seq":45}
+{"ts":1771924942,"level":"info","workflow":"self-test-matrix","step":"Run matrix-agent tests","msg":"test api::tests::test_extract_nonce_rejects_empty_value ... ok","event":"stdout","run_id":"self-test-matrix-1771924941948","seq":46}
+{"ts":1771924942,"level":"info","workflow":"self-test-matrix","step":"Run matrix-agent tests","msg":"test api::tests::test_extract_timestamp_rejects_invalid_values ... ok","event":"stdout","run_id":"self-test-matrix-1771924941948","seq":47}
+{"ts":1771924942,"level":"info","workflow":"self-test-matrix","step":"Run matrix-agent tests","msg":"test config_puller::tests::test_report_ready_writes_json_payload ... ok","event":"stdout","run_id":"self-test-matrix-1771924941948","seq":48}
+{"ts":1771924942,"level":"info","workflow":"self-test-matrix","step":"Run matrix-agent tests","msg":"test api::tests::test_extract_signature_accepts_prefixed_header ... ok","event":"stdout","run_id":"self-test-matrix-1771924941948","seq":49}
+{"ts":1771924942,"level":"info","workflow":"self-test-matrix","step":"Run matrix-agent tests","msg":"test api::tests::test_map_auth_error_maps_expected_status_codes ... ok","event":"stdout","run_id":"self-test-matrix-1771924941948","seq":50}
+{"ts":1771924942,"level":"info","workflow":"self-test-matrix","step":"Run matrix-agent tests","msg":"test config_puller::tests::test_ack_pending_workflow_archives_completed_workflow ... ok","event":"stdout","run_id":"self-test-matrix-1771924941948","seq":51}
+{"ts":1771924942,"level":"info","workflow":"self-test-matrix","step":"Run matrix-agent tests","msg":"test config_puller::tests::test_pull_returns_workflow_and_config_when_present ... ok","event":"stdout","run_id":"self-test-matrix-1771924941948","seq":52}
+{"ts":1771924942,"level":"info","workflow":"self-test-matrix","step":"Run matrix-agent tests","msg":"test api::tests::test_extract_timestamp_accepts_valid_integer ... ok","event":"stdout","run_id":"self-test-matrix-1771924941948","seq":53}
+{"ts":1771924942,"level":"info","workflow":"self-test-matrix","step":"Run matrix-agent tests","msg":"test config_puller::tests::test_pull_returns_none_when_objects_missing ... ok","event":"stdout","run_id":"self-test-matrix-1771924941948","seq":54}
+{"ts":1771924942,"level":"info","workflow":"self-test-matrix","step":"Run matrix-agent tests","msg":"test config_puller::tests::test_pull_fails_when_pending_workflow_object_missing ... ok","event":"stdout","run_id":"self-test-matrix-1771924941948","seq":55}
+{"ts":1771924942,"level":"info","workflow":"self-test-matrix","step":"Run matrix-agent tests","msg":"test config_puller::tests::test_pull_rejects_invalid_workflow_payload ... ok","event":"stdout","run_id":"self-test-matrix-1771924941948","seq":56}
+{"ts":1771924942,"level":"info","workflow":"self-test-matrix","step":"Run matrix-agent tests","msg":"test engine::tests::test_build_docker_run_args_supports_ports_env_and_labels ... ok","event":"stdout","run_id":"self-test-matrix-1771924941948","seq":57}
+{"ts":1771924942,"level":"info","workflow":"self-test-matrix","step":"Run matrix-agent tests","msg":"test api::tests::test_extract_signature_rejects_missing_or_invalid_header ... ok","event":"stdout","run_id":"self-test-matrix-1771924941948","seq":58}
+{"ts":1771924942,"level":"info","workflow":"self-test-matrix","step":"Run matrix-agent tests","msg":"test engine::tests::test_compute_config_etag_changes_with_content ... ok","event":"stdout","run_id":"self-test-matrix-1771924941948","seq":59}
+{"ts":1771924942,"level":"info","workflow":"self-test-matrix","step":"Run matrix-agent tests","msg":"test engine::tests::test_merged_env_prefers_step_values_over_workflow_values ... ok","event":"stdout","run_id":"self-test-matrix-1771924941948","seq":60}
+{"ts":1771924942,"level":"info","workflow":"self-test-matrix","step":"Run matrix-agent tests","msg":"test metrics::influxdb::tests::test_format_field_handles_each_value_type ... ok","event":"stdout","run_id":"self-test-matrix-1771924941948","seq":61}
+{"ts":1771924942,"level":"info","workflow":"self-test-matrix","step":"Run matrix-agent tests","msg":"test metrics::influxdb::tests::test_to_line_protocol_renders_sorted_tags_and_fields ... ok","event":"stdout","run_id":"self-test-matrix-1771924941948","seq":62}
+{"ts":1771924942,"level":"info","workflow":"self-test-matrix","step":"Run matrix-agent tests","msg":"test metrics::influxdb::tests::test_to_line_protocol_skips_points_with_no_fields ... ok","event":"stdout","run_id":"self-test-matrix-1771924941948","seq":63}
+{"ts":1771924942,"level":"info","workflow":"self-test-matrix","step":"Run matrix-agent tests","msg":"test metrics::tests::test_exporter_state_push_merged_failed_batch_replaces_buffer ... ok","event":"stdout","run_id":"self-test-matrix-1771924941948","seq":64}
+{"ts":1771924942,"level":"info","workflow":"self-test-matrix","step":"Run matrix-agent tests","msg":"test updater::tests::test_compare_versions ... ok","event":"stdout","run_id":"self-test-matrix-1771924941948","seq":65}
+{"ts":1771924942,"level":"info","workflow":"self-test-matrix","step":"Run matrix-agent tests","msg":"test metrics::prometheus::tests::test_format_labels_sorts_and_escapes_values ... ok","event":"stdout","run_id":"self-test-matrix-1771924941948","seq":66}
+{"ts":1771924942,"level":"info","workflow":"self-test-matrix","step":"Run matrix-agent tests","msg":"test metrics::prometheus::tests::test_render_includes_numeric_fields_and_skips_text ... ok","event":"stdout","run_id":"self-test-matrix-1771924941948","seq":67}
+{"ts":1771924942,"level":"info","workflow":"self-test-matrix","step":"Run matrix-agent tests","msg":"test metrics::tests::test_exporter_state_merges_buffer_and_fresh_points ... ok","event":"stdout","run_id":"self-test-matrix-1771924941948","seq":68}
+{"ts":1771924942,"level":"info","workflow":"self-test-matrix","step":"Run matrix-agent tests","msg":"test engine::tests::test_apply_pulled_runtime_config_updates_runtime_control ... ok","event":"stdout","run_id":"self-test-matrix-1771924941948","seq":69}
+{"ts":1771924942,"level":"info","workflow":"self-test-matrix","step":"Run matrix-agent tests","msg":"test engine::tests::test_substitute_env_replaces_known_placeholders_only ... ok","event":"stdout","run_id":"self-test-matrix-1771924941948","seq":70}
+{"ts":1771924942,"level":"info","workflow":"self-test-matrix","step":"Run matrix-agent tests","msg":"test metrics::prometheus::tests::test_sanitize_metric_name_replaces_invalid_chars ... ok","event":"stdout","run_id":"self-test-matrix-1771924941948","seq":71}
+{"ts":1771924942,"level":"info","workflow":"self-test-matrix","step":"Run matrix-agent tests","msg":"test updater::tests::test_update_writes_staged_binary_and_state ... ok","event":"stdout","run_id":"self-test-matrix-1771924941948","seq":72}
+{"ts":1771924942,"level":"info","workflow":"self-test-matrix","step":"Run matrix-agent tests","msg":"test engine::tests::test_execute_workflow_fails_on_unknown_uses_handler ... ok","event":"stdout","run_id":"self-test-matrix-1771924941948","seq":73}
+{"ts":1771924942,"level":"info","workflow":"self-test-matrix","step":"Run matrix-agent tests","msg":"test engine::tests::test_run_shell_step_returns_error_for_non_zero_exit ... ok","event":"stdout","run_id":"self-test-matrix-1771924941948","seq":74}
+{"ts":1771924942,"level":"info","workflow":"self-test-matrix","step":"Run matrix-agent tests","msg":"test updater::tests::test_read_text_source_from_file ... ok","event":"stdout","run_id":"self-test-matrix-1771924941948","seq":75}
+{"ts":1771924942,"level":"info","workflow":"self-test-matrix","step":"Run matrix-agent tests","msg":"test engine::tests::test_execute_workflow_parses_actions_commands_and_masks_output ... ok","event":"stdout","run_id":"self-test-matrix-1771924941948","seq":76}
+{"ts":1771924942,"level":"info","workflow":"self-test-matrix","step":"Run matrix-agent tests","msg":"test engine::tests::test_execute_workflow_preserves_annotation_parameters_in_actions_stream ... ok","event":"stdout","run_id":"self-test-matrix-1771924941948","seq":77}
+{"ts":1771924942,"level":"info","workflow":"self-test-matrix","step":"Run matrix-agent tests","msg":"test engine::tests::test_execute_workflow_supports_run_and_mock_uses ... ok","event":"stdout","run_id":"self-test-matrix-1771924941948","seq":78}
+{"ts":1771924942,"level":"info","workflow":"self-test-matrix","step":"Run matrix-agent tests","msg":"test engine::tests::test_execute_workflow_agent_update_emits_updated_event ... ok","event":"stdout","run_id":"self-test-matrix-1771924941948","seq":79}
+{"ts":1771924942,"level":"info","workflow":"self-test-matrix","step":"Run matrix-agent tests","msg":"test metrics::influxdb::tests::test_write_url_trims_trailing_slash ... ok","event":"stdout","run_id":"self-test-matrix-1771924941948","seq":80}
+{"ts":1771924942,"level":"info","workflow":"self-test-matrix","step":"Run matrix-agent tests","msg":"test metrics::tests::test_exporter_state_push_failed_batch_caps_buffer_size ... ok","event":"stdout","run_id":"self-test-matrix-1771924941948","seq":81}
+{"ts":1771924942,"level":"info","workflow":"self-test-matrix","step":"Run matrix-agent tests","msg":"test result: ok. 36 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s","event":"stdout","run_id":"self-test-matrix-1771924941948","seq":82}
+{"ts":1771924942,"level":"info","workflow":"self-test-matrix","step":"Run matrix-agent tests","msg":"end group","event":"group_end","success":true,"run_id":"self-test-matrix-1771924941948","seq":83}
+{"ts":1771924942,"level":"info","workflow":"self-test-matrix","step":"Run matrix-server tests","msg":"executing step","run_id":"self-test-matrix-1771924941948","seq":84}
+{"ts":1771924942,"level":"info","workflow":"self-test-matrix","step":"Run matrix-server tests","msg":"$ set -e\ncd /home/lucas/code/matrix\necho \"::group::matrix-server tests\"\ncargo test -p matrix-server\necho \"::endgroup::\"\n","event":"command","run_id":"self-test-matrix-1771924941948","seq":85}
+{"ts":1771924942,"level":"info","workflow":"self-test-matrix","step":"Run matrix-server tests","msg":"matrix-server tests","event":"group_start","success":true,"run_id":"self-test-matrix-1771924941948","seq":86}
+{"ts":1771924942,"level":"warn","workflow":"self-test-matrix","step":"Run matrix-server tests","msg":"warning: `/home/lucas/.cargo/config` is deprecated in favor of `config.toml`","event":"stderr","run_id":"self-test-matrix-1771924941948","seq":87}
+{"ts":1771924942,"level":"warn","workflow":"self-test-matrix","step":"Run matrix-server tests","msg":"  |","event":"stderr","run_id":"self-test-matrix-1771924941948","seq":88}
+{"ts":1771924942,"level":"warn","workflow":"self-test-matrix","step":"Run matrix-server tests","msg":"  = help: if you need to support cargo 1.38 or earlier, you can symlink `config` to `config.toml`","event":"stderr","run_id":"self-test-matrix-1771924941948","seq":89}
+{"ts":1771924942,"level":"warn","workflow":"self-test-matrix","step":"Run matrix-server tests","msg":"   Compiling hyper-rustls v0.24.2","event":"stderr","run_id":"self-test-matrix-1771924941948","seq":90}
+{"ts":1771924942,"level":"warn","workflow":"self-test-matrix","step":"Run matrix-server tests","msg":"   Compiling aws-sigv4 v1.4.1","event":"stderr","run_id":"self-test-matrix-1771924941948","seq":91}
+{"ts":1771924942,"level":"warn","workflow":"self-test-matrix","step":"Run matrix-server tests","msg":"   Compiling aws-smithy-http-client v1.1.11","event":"stderr","run_id":"self-test-matrix-1771924941948","seq":92}
+{"ts":1771924943,"level":"warn","workflow":"self-test-matrix","step":"Run matrix-server tests","msg":"   Compiling aws-smithy-runtime v1.10.2","event":"stderr","run_id":"self-test-matrix-1771924941948","seq":93}
+{"ts":1771924944,"level":"warn","workflow":"self-test-matrix","step":"Run matrix-server tests","msg":"   Compiling aws-runtime v1.7.1","event":"stderr","run_id":"self-test-matrix-1771924941948","seq":94}
+{"ts":1771924944,"level":"warn","workflow":"self-test-matrix","step":"Run matrix-server tests","msg":"   Compiling aws-sdk-s3 v1.124.0","event":"stderr","run_id":"self-test-matrix-1771924941948","seq":95}
+{"ts":1771924944,"level":"warn","workflow":"self-test-matrix","step":"Run matrix-server tests","msg":"   Compiling aws-sdk-ssooidc v1.97.0","event":"stderr","run_id":"self-test-matrix-1771924941948","seq":96}
+{"ts":1771924944,"level":"warn","workflow":"self-test-matrix","step":"Run matrix-server tests","msg":"   Compiling aws-sdk-sts v1.99.0","event":"stderr","run_id":"self-test-matrix-1771924941948","seq":97}
+{"ts":1771924944,"level":"warn","workflow":"self-test-matrix","step":"Run matrix-server tests","msg":"   Compiling aws-sdk-sso v1.95.0","event":"stderr","run_id":"self-test-matrix-1771924941948","seq":98}
+{"ts":1771924946,"level":"warn","workflow":"self-test-matrix","step":"Run matrix-server tests","msg":"   Compiling aws-config v1.8.14","event":"stderr","run_id":"self-test-matrix-1771924941948","seq":99}
+{"ts":1771924954,"level":"warn","workflow":"self-test-matrix","step":"Run matrix-server tests","msg":"   Compiling matrix-common v0.1.0 (/home/lucas/code/matrix/common)","event":"stderr","run_id":"self-test-matrix-1771924941948","seq":100}
+{"ts":1771924959,"level":"warn","workflow":"self-test-matrix","step":"Run matrix-server tests","msg":"   Compiling matrix-server v0.1.0 (/home/lucas/code/matrix/server)","event":"stderr","run_id":"self-test-matrix-1771924941948","seq":101}
+{"ts":1771924960,"level":"warn","workflow":"self-test-matrix","step":"Run matrix-server tests","msg":"    Finished `test` profile [unoptimized + debuginfo] target(s) in 18.60s","event":"stderr","run_id":"self-test-matrix-1771924941948","seq":102}
+{"ts":1771924960,"level":"warn","workflow":"self-test-matrix","step":"Run matrix-server tests","msg":"     Running unittests src/main.rs (target/debug/deps/matrix_server-0dc99aa4589258b7)","event":"stderr","run_id":"self-test-matrix-1771924941948","seq":103}
+{"ts":1771924960,"level":"info","workflow":"self-test-matrix","step":"Run matrix-server tests","msg":"running 10 tests","event":"stdout","run_id":"self-test-matrix-1771924941948","seq":104}
+{"ts":1771924960,"level":"info","workflow":"self-test-matrix","step":"Run matrix-server tests","msg":"test api::tests::test_is_control_plane_request_authorized_accepts_header_or_bearer ... ok","event":"stdout","run_id":"self-test-matrix-1771924941948","seq":105}
+{"ts":1771924960,"level":"info","workflow":"self-test-matrix","step":"Run matrix-server tests","msg":"test api::tests::test_normalize_agent_address_accepts_host_port_and_full_url ... ok","event":"stdout","run_id":"self-test-matrix-1771924941948","seq":106}
+{"ts":1771924960,"level":"info","workflow":"self-test-matrix","step":"Run matrix-server tests","msg":"test api::tests::test_map_error_uses_expected_status_codes ... ok","event":"stdout","run_id":"self-test-matrix-1771924941948","seq":107}
+{"ts":1771924960,"level":"info","workflow":"self-test-matrix","step":"Run matrix-server tests","msg":"test api::tests::test_is_control_plane_request_authorized_when_disabled ... ok","event":"stdout","run_id":"self-test-matrix-1771924941948","seq":108}
+{"ts":1771924960,"level":"info","workflow":"self-test-matrix","step":"Run matrix-server tests","msg":"test api::tests::test_validate_template_name_accepts_safe_name ... ok","event":"stdout","run_id":"self-test-matrix-1771924941948","seq":109}
+{"ts":1771924960,"level":"info","workflow":"self-test-matrix","step":"Run matrix-server tests","msg":"test api::tests::test_validate_template_name_rejects_unsafe_name ... ok","event":"stdout","run_id":"self-test-matrix-1771924941948","seq":110}
+{"ts":1771924960,"level":"info","workflow":"self-test-matrix","step":"Run matrix-server tests","msg":"test api::tests::test_workflow_template_key_uses_template_prefix ... ok","event":"stdout","run_id":"self-test-matrix-1771924941948","seq":111}
+{"ts":1771924960,"level":"info","workflow":"self-test-matrix","step":"Run matrix-server tests","msg":"test storage::tests::test_is_bucket_already_exists_error_matches_known_messages ... ok","event":"stdout","run_id":"self-test-matrix-1771924941948","seq":112}
+{"ts":1771924960,"level":"info","workflow":"self-test-matrix","step":"Run matrix-server tests","msg":"test api::tests::test_render_agent_update_workflow_contains_required_fields ... ok","event":"stdout","run_id":"self-test-matrix-1771924941948","seq":113}
+{"ts":1771924960,"level":"info","workflow":"self-test-matrix","step":"Run matrix-server tests","msg":"test api::tests::test_validate_workflow_payload_rejects_invalid_workflow ... ok","event":"stdout","run_id":"self-test-matrix-1771924941948","seq":114}
+{"ts":1771924960,"level":"info","workflow":"self-test-matrix","step":"Run matrix-server tests","msg":"test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s","event":"stdout","run_id":"self-test-matrix-1771924941948","seq":115}
+{"ts":1771924960,"level":"warn","workflow":"self-test-matrix","step":"Run matrix-server tests","msg":"     Running tests/e2e_smoke.rs (target/debug/deps/e2e_smoke-a6fabc4ff5632136)","event":"stderr","run_id":"self-test-matrix-1771924941948","seq":116}
+{"ts":1771924960,"level":"info","workflow":"self-test-matrix","step":"Run matrix-server tests","msg":"running 5 tests","event":"stdout","run_id":"self-test-matrix-1771924941948","seq":117}
+{"ts":1771924960,"level":"info","workflow":"self-test-matrix","step":"Run matrix-server tests","msg":"test e2e::attempt_1::attempt_1_smoke_deploy_flow ... ignored, requires docker + local process spawn","event":"stdout","run_id":"self-test-matrix-1771924941948","seq":118}
+{"ts":1771924960,"level":"info","workflow":"self-test-matrix","step":"Run matrix-server tests","msg":"test e2e::attempt_2::attempt_2_negative_auth_paths ... ignored, requires docker + local process spawn","event":"stdout","run_id":"self-test-matrix-1771924941948","seq":119}
+{"ts":1771924960,"level":"info","workflow":"self-test-matrix","step":"Run matrix-server tests","msg":"test e2e::attempt_3::attempt_3_self_update_assignment_flow ... ignored, requires docker + local process spawn","event":"stdout","run_id":"self-test-matrix-1771924941948","seq":120}
+{"ts":1771924960,"level":"info","workflow":"self-test-matrix","step":"Run matrix-server tests","msg":"test e2e::attempt_4::attempt_4_phase5_control_plane_features ... ignored, requires docker + local process spawn","event":"stdout","run_id":"self-test-matrix-1771924941948","seq":121}
+{"ts":1771924960,"level":"info","workflow":"self-test-matrix","step":"Run matrix-server tests","msg":"test e2e::attempt_5::attempt_5_run_summary_and_log_filters ... ignored, requires docker + local process spawn","event":"stdout","run_id":"self-test-matrix-1771924941948","seq":122}
+{"ts":1771924960,"level":"info","workflow":"self-test-matrix","step":"Run matrix-server tests","msg":"test result: ok. 0 passed; 0 failed; 5 ignored; 0 measured; 0 filtered out; finished in 0.00s","event":"stdout","run_id":"self-test-matrix-1771924941948","seq":123}
+{"ts":1771924960,"level":"info","workflow":"self-test-matrix","step":"Run matrix-server tests","msg":"end group","event":"group_end","success":true,"run_id":"self-test-matrix-1771924941948","seq":124}
+{"ts":1771924960,"level":"info","workflow":"self-test-matrix","msg":"workflow completed","success":true,"duration_ms":18755,"run_id":"self-test-matrix-1771924941948","seq":125}

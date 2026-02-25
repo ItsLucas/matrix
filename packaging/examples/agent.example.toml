@@ -1,0 +1,23 @@
+[agent]
+id = "agent-001"
+listen_addr = "0.0.0.0:8090"
+hmac_secret = "CHANGE_ME_HMAC_SECRET"
+
+[config_store]
+endpoint = "https://your-s3-or-r2-endpoint"
+bucket = "matrix"
+access_key = "CHANGE_ME_ACCESS_KEY"
+secret_key = "CHANGE_ME_SECRET_KEY"
+region = "auto"
+poll_interval = 300
+
+# Optional metrics config
+# [metrics]
+# collect_interval = 30
+#
+# [[metrics.exporters]]
+# type = "influxdb"
+# url = "https://influxdb.example.com"
+# bucket = "matrix-metrics"
+# token = "CHANGE_ME_INFLUX_TOKEN"
+# org = "your-org"
