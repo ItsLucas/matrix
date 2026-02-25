@@ -12,7 +12,7 @@ tokio = { version = "1", features = ["full"] }
 
 # HTTP
 axum = "0.8"
-reqwest = { version = "0.12", features = ["json"] }
+reqwest = { version = "0.12", default-features = false, features = ["json", "rustls-tls"] }
 
 # Object storage
 aws-sdk-s3 = "1"
